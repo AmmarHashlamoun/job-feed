@@ -1,12 +1,12 @@
 {
  "summary": {
-  "generated_at": "2026-11-29T00:48:45Z",
+  "generated_at": "2026-11-29T02:44:45Z",
   "boards": 365,
   "ok": 334,
   "failed": 31,
-  "jobs_seen": 35440,
-  "jobs_kept": 765,
-  "new_today": 17
+  "jobs_seen": 35032,
+  "jobs_kept": 742,
+  "new_today": 23
  },
  "boards": [
   {
@@ -57,16 +57,6 @@
    "seen": 0,
    "kept": 0,
    "error": "no board found (smartrecruiters:axonify:empty board, greenhouse:axonify:404, lever:axonify:404, ashby:axonify:404, workable:axonify:404, bamboohr:axonify:JSONDecodeError, recruitee:axonify:404)",
-   "resolved": ""
-  },
-  {
-   "company": "Borrowell",
-   "ats": "workable",
-   "token": "borrowell",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
    "resolved": ""
   },
   {
@@ -137,6 +127,16 @@
    "seen": 0,
    "kept": 0,
    "error": "no board found (smartrecruiters:haply:empty board, greenhouse:haply:404, lever:haply:404, ashby:haply:404, workable:haply:429, bamboohr:haply:JSONDecodeError, recruitee:haply:404, greenhouse:haplyrobo",
+   "resolved": ""
+  },
+  {
+   "company": "Inovia portfolio",
+   "ats": "getro",
+   "token": "careers.inovia.vc",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "no Getro board (careers.inovia.vc:TimeoutError, jobs.inovia.vc:URLError, talent.inovia.vc:URLError)",
    "resolved": ""
   },
   {
@@ -415,7 +415,7 @@
    "token": "careers.aircanada.com/ca/en",
    "ok": true,
    "seen": 59,
-   "kept": 2,
+   "kept": 4,
    "error": "",
    "resolved": ""
   },
@@ -670,6 +670,16 @@
    "resolved": ""
   },
   {
+   "company": "Borrowell",
+   "ats": "workable",
+   "token": "borrowell",
+   "ok": true,
+   "seen": 3,
+   "kept": 1,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Bosch",
    "ats": "smartrecruiters",
    "token": "BoschGroup",
@@ -834,7 +844,7 @@
    "ats": "rmk",
    "token": "careers.brampton.ca",
    "ok": true,
-   "seen": 21,
+   "seen": 19,
    "kept": 1,
    "error": "",
    "resolved": ""
@@ -1084,8 +1094,8 @@
    "ats": "rmk",
    "token": "careers.deloitte.ca",
    "ok": true,
-   "seen": 340,
-   "kept": 10,
+   "seen": 337,
+   "kept": 13,
    "error": "",
    "resolved": ""
   },
@@ -1404,7 +1414,7 @@
    "ats": "oraclehcm",
    "token": "efds.fa.em5.oraclecloud.com",
    "ok": true,
-   "seen": 865,
+   "seen": 863,
    "kept": 2,
    "error": "",
    "resolved": ""
@@ -1786,16 +1796,6 @@
    "ok": true,
    "seen": 65,
    "kept": 1,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "Inovia portfolio",
-   "ats": "getro",
-   "token": "careers.inovia.vc",
-   "ok": true,
-   "seen": 404,
-   "kept": 48,
    "error": "",
    "resolved": ""
   },
@@ -2284,7 +2284,7 @@
    "ats": "oraclehcm",
    "token": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
    "ok": true,
-   "seen": 571,
+   "seen": 572,
    "kept": 11,
    "error": "",
    "resolved": ""
@@ -2425,7 +2425,7 @@
    "token": "careers.opentext.com/us/en",
    "ok": true,
    "seen": 358,
-   "kept": 4,
+   "kept": 2,
    "error": "",
    "resolved": ""
   },
@@ -3154,7 +3154,7 @@
    "ats": "auto",
    "token": "tennr",
    "ok": true,
-   "seen": 24,
+   "seen": 23,
    "kept": 0,
    "error": "",
    "resolved": "ashby:tennr"
