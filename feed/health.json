@@ -1,12 +1,12 @@
 {
  "summary": {
-  "generated_at": "2026-11-29T02:44:45Z",
+  "generated_at": "2026-11-29T12:19:25Z",
   "boards": 365,
-  "ok": 334,
-  "failed": 31,
-  "jobs_seen": 35032,
-  "jobs_kept": 742,
-  "new_today": 23
+  "ok": 333,
+  "failed": 32,
+  "jobs_seen": 35339,
+  "jobs_kept": 754,
+  "new_today": 52
  },
  "boards": [
   {
@@ -57,6 +57,16 @@
    "seen": 0,
    "kept": 0,
    "error": "no board found (smartrecruiters:axonify:empty board, greenhouse:axonify:404, lever:axonify:404, ashby:axonify:404, workable:axonify:404, bamboohr:axonify:JSONDecodeError, recruitee:axonify:404)",
+   "resolved": ""
+  },
+  {
+   "company": "Borrowell",
+   "ats": "workable",
+   "token": "borrowell",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
    "resolved": ""
   },
   {
@@ -130,16 +140,6 @@
    "resolved": ""
   },
   {
-   "company": "Inovia portfolio",
-   "ats": "getro",
-   "token": "careers.inovia.vc",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "no Getro board (careers.inovia.vc:TimeoutError, jobs.inovia.vc:URLError, talent.inovia.vc:URLError)",
-   "resolved": ""
-  },
-  {
    "company": "Intellijoint Surgical",
    "ats": "auto",
    "token": "intellijoint",
@@ -167,6 +167,16 @@
    "seen": 0,
    "kept": 0,
    "error": "no board found (smartrecruiters:mappedin:empty board, greenhouse:mappedin:404, lever:mappedin:404, ashby:mappedin:404, workable:mappedin:404, bamboohr:mappedin:JSONDecodeError, recruitee:mappedin:404)",
+   "resolved": ""
+  },
+  {
+   "company": "Microsoft (careers site)",
+   "ats": "pcsx",
+   "token": "apply.careers.microsoft.com",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
    "resolved": ""
   },
   {
@@ -414,7 +424,7 @@
    "ats": "phenom",
    "token": "careers.aircanada.com/ca/en",
    "ok": true,
-   "seen": 59,
+   "seen": 58,
    "kept": 4,
    "error": "",
    "resolved": ""
@@ -454,8 +464,8 @@
    "ats": "amazon",
    "token": "amazon",
    "ok": true,
-   "seen": 356,
-   "kept": 46,
+   "seen": 353,
+   "kept": 45,
    "error": "",
    "resolved": ""
   },
@@ -634,7 +644,7 @@
    "ats": "workday",
    "token": "bb",
    "ok": true,
-   "seen": 17,
+   "seen": 16,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -666,16 +676,6 @@
    "ok": true,
    "seen": 4,
    "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "Borrowell",
-   "ats": "workable",
-   "token": "borrowell",
-   "ok": true,
-   "seen": 3,
-   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -754,7 +754,7 @@
    "ats": "workday",
    "token": "canadiantirecorporation",
    "ok": true,
-   "seen": 105,
+   "seen": 104,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -824,7 +824,7 @@
    "ats": "workday",
    "token": "cineplex",
    "ok": true,
-   "seen": 166,
+   "seen": 165,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -844,7 +844,7 @@
    "ats": "rmk",
    "token": "careers.brampton.ca",
    "ok": true,
-   "seen": 19,
+   "seen": 24,
    "kept": 1,
    "error": "",
    "resolved": ""
@@ -914,7 +914,7 @@
    "ats": "rmk",
    "token": "careers.cn.ca",
    "ok": true,
-   "seen": 19,
+   "seen": 18,
    "kept": 1,
    "error": "",
    "resolved": ""
@@ -985,7 +985,7 @@
    "token": "www1.communitech.ca",
    "ok": true,
    "seen": 500,
-   "kept": 20,
+   "kept": 19,
    "error": "",
    "resolved": ""
   },
@@ -1054,8 +1054,8 @@
    "ats": "dayforce",
    "token": "westerkirk",
    "ok": true,
-   "seen": 72,
-   "kept": 1,
+   "seen": 71,
+   "kept": 0,
    "error": "",
    "resolved": ""
   },
@@ -1094,8 +1094,8 @@
    "ats": "rmk",
    "token": "careers.deloitte.ca",
    "ok": true,
-   "seen": 337,
-   "kept": 13,
+   "seen": 326,
+   "kept": 12,
    "error": "",
    "resolved": ""
   },
@@ -1114,7 +1114,7 @@
    "ats": "auto",
    "token": "dexterity",
    "ok": true,
-   "seen": 14,
+   "seen": 13,
    "kept": 0,
    "error": "",
    "resolved": "lever:dexterity"
@@ -1304,7 +1304,7 @@
    "ats": "dayforce",
    "token": "esentire",
    "ok": true,
-   "seen": 18,
+   "seen": 19,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1414,7 +1414,7 @@
    "ats": "oraclehcm",
    "token": "efds.fa.em5.oraclecloud.com",
    "ok": true,
-   "seen": 863,
+   "seen": 859,
    "kept": 2,
    "error": "",
    "resolved": ""
@@ -1800,6 +1800,16 @@
    "resolved": ""
   },
   {
+   "company": "Inovia portfolio",
+   "ats": "getro",
+   "token": "careers.inovia.vc",
+   "ok": true,
+   "seen": 404,
+   "kept": 48,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Insight Canada",
    "ats": "rmk",
    "token": "jobsearch.insight.com",
@@ -2154,7 +2164,7 @@
    "ats": "ukg",
    "token": "MAC5000MCDW",
    "ok": true,
-   "seen": 237,
+   "seen": 226,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -2174,18 +2184,8 @@
    "ats": "oraclehcm",
    "token": "ehtc.fa.ca2.oraclecloud.com",
    "ok": true,
-   "seen": 44,
+   "seen": 43,
    "kept": 2,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "Microsoft (careers site)",
-   "ats": "pcsx",
-   "token": "apply.careers.microsoft.com",
-   "ok": true,
-   "seen": 68,
-   "kept": 9,
    "error": "",
    "resolved": ""
   },
@@ -2374,7 +2374,7 @@
    "ats": "phenom",
    "token": "careers.omers.com/ca/en",
    "ok": true,
-   "seen": 50,
+   "seen": 51,
    "kept": 1,
    "error": "",
    "resolved": ""
@@ -2384,7 +2384,7 @@
    "ats": "workday",
    "token": "oh",
    "ok": true,
-   "seen": 17,
+   "seen": 16,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2394,7 +2394,7 @@
    "ats": "rmk",
    "token": "jobs.opg.com",
    "ok": true,
-   "seen": 18,
+   "seen": 17,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2424,8 +2424,8 @@
    "ats": "phenom",
    "token": "careers.opentext.com/us/en",
    "ok": true,
-   "seen": 358,
-   "kept": 2,
+   "seen": 359,
+   "kept": 5,
    "error": "",
    "resolved": ""
   },
@@ -2534,7 +2534,7 @@
    "ats": "greenhouse",
    "token": "planetlabs",
    "ok": true,
-   "seen": 102,
+   "seen": 99,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2594,7 +2594,7 @@
    "ats": "rmk",
    "token": "careers.purolator.com",
    "ok": true,
-   "seen": 33,
+   "seen": 32,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -2654,7 +2654,7 @@
    "ats": "workday",
    "token": "redhat",
    "ok": true,
-   "seen": 3,
+   "seen": 1,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2804,7 +2804,7 @@
    "ats": "workday",
    "token": "salesforce",
    "ok": true,
-   "seen": 46,
+   "seen": 45,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -2824,7 +2824,7 @@
    "ats": "greenhouse",
    "token": "samsara",
    "ok": true,
-   "seen": 298,
+   "seen": 317,
    "kept": 4,
    "error": "",
    "resolved": ""
@@ -3564,8 +3564,8 @@
    "ats": "rmk",
    "token": "careers.wipro.com",
    "ok": true,
-   "seen": 30,
-   "kept": 8,
+   "seen": 23,
+   "kept": 6,
    "error": "",
    "resolved": ""
   },
