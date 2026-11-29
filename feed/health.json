@@ -1,12 +1,12 @@
 {
  "summary": {
-  "generated_at": "2026-11-28T12:06:36Z",
+  "generated_at": "2026-11-29T00:48:45Z",
   "boards": 365,
   "ok": 334,
   "failed": 31,
-  "jobs_seen": 35425,
-  "jobs_kept": 771,
-  "new_today": 60
+  "jobs_seen": 35440,
+  "jobs_kept": 765,
+  "new_today": 17
  },
  "boards": [
   {
@@ -136,7 +136,7 @@
    "ok": false,
    "seen": 0,
    "kept": 0,
-   "error": "no board found (smartrecruiters:haply:empty board, greenhouse:haply:404, lever:haply:404, ashby:haply:404, bamboohr:haply:JSONDecodeError, recruitee:haply:404, greenhouse:haplyrobotics:404, lever:hapl",
+   "error": "no board found (smartrecruiters:haply:empty board, greenhouse:haply:404, lever:haply:404, ashby:haply:404, workable:haply:429, bamboohr:haply:JSONDecodeError, recruitee:haply:404, greenhouse:haplyrobo",
    "resolved": ""
   },
   {
@@ -156,7 +156,7 @@
    "ok": false,
    "seen": 0,
    "kept": 0,
-   "error": "no board found (smartrecruiters:kinova:empty board, greenhouse:kinova:404, lever:kinova:404, ashby:kinova:404, workable:kinova:404, bamboohr:kinova:JSONDecodeError, recruitee:kinova:404)",
+   "error": "no board found (smartrecruiters:kinova:empty board, greenhouse:kinova:404, lever:kinova:404, ashby:kinova:404, workable:kinova:429, bamboohr:kinova:JSONDecodeError, recruitee:kinova:404)",
    "resolved": ""
   },
   {
@@ -306,7 +306,7 @@
    "ok": false,
    "seen": 0,
    "kept": 0,
-   "error": "no board found (smartrecruiters:vention:empty board, greenhouse:vention:404, lever:vention:404, ashby:vention:404, bamboohr:vention:JSONDecodeError, recruitee:vention:404)",
+   "error": "no board found (smartrecruiters:vention:empty board, greenhouse:vention:404, lever:vention:404, ashby:vention:404, workable:vention:429, bamboohr:vention:JSONDecodeError, recruitee:vention:404)",
    "resolved": ""
   },
   {
@@ -564,7 +564,7 @@
    "ats": "greenhouse",
    "token": "asteralabs",
    "ok": true,
-   "seen": 181,
+   "seen": 180,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -814,7 +814,7 @@
    "ats": "workday",
    "token": "cineplex",
    "ok": true,
-   "seen": 162,
+   "seen": 166,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -834,7 +834,7 @@
    "ats": "rmk",
    "token": "careers.brampton.ca",
    "ok": true,
-   "seen": 22,
+   "seen": 21,
    "kept": 1,
    "error": "",
    "resolved": ""
@@ -904,8 +904,8 @@
    "ats": "rmk",
    "token": "careers.cn.ca",
    "ok": true,
-   "seen": 11,
-   "kept": 0,
+   "seen": 19,
+   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -954,7 +954,7 @@
    "ats": "greenhouse",
    "token": "coinbase",
    "ok": true,
-   "seen": 256,
+   "seen": 257,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1014,8 +1014,8 @@
    "ats": "greenhouse",
    "token": "databricks",
    "ok": true,
-   "seen": 888,
-   "kept": 4,
+   "seen": 889,
+   "kept": 5,
    "error": "",
    "resolved": ""
   },
@@ -1084,8 +1084,8 @@
    "ats": "rmk",
    "token": "careers.deloitte.ca",
    "ok": true,
-   "seen": 339,
-   "kept": 17,
+   "seen": 340,
+   "kept": 10,
    "error": "",
    "resolved": ""
   },
@@ -1234,7 +1234,7 @@
    "ats": "greenhouse",
    "token": "elastic",
    "ok": true,
-   "seen": 369,
+   "seen": 376,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1404,7 +1404,7 @@
    "ats": "oraclehcm",
    "token": "efds.fa.em5.oraclecloud.com",
    "ok": true,
-   "seen": 863,
+   "seen": 865,
    "kept": 2,
    "error": "",
    "resolved": ""
@@ -1514,7 +1514,7 @@
    "ats": "getro",
    "token": "jobs.georgian.io",
    "ok": true,
-   "seen": 208,
+   "seen": 209,
    "kept": 34,
    "error": "",
    "resolved": "getro:careers.georgian.io"
@@ -1724,7 +1724,7 @@
    "ats": "greenhouse",
    "token": "hubspotjobs",
    "ok": true,
-   "seen": 141,
+   "seen": 140,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1774,7 +1774,7 @@
    "ats": "smartrecruiters",
    "token": "IndigoBooksMusic",
    "ok": true,
-   "seen": 87,
+   "seen": 79,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1854,7 +1854,7 @@
    "ats": "greenhouse",
    "token": "jetsonhome",
    "ok": true,
-   "seen": 53,
+   "seen": 58,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -2054,7 +2054,7 @@
    "ats": "getro",
    "token": "jobs.luxcapital.com",
    "ok": true,
-   "seen": 161,
+   "seen": 160,
    "kept": 23,
    "error": "",
    "resolved": ""
@@ -2115,7 +2115,7 @@
    "token": "techjobs.marsdd.com",
    "ok": true,
    "seen": 500,
-   "kept": 21,
+   "kept": 20,
    "error": "",
    "resolved": ""
   },
@@ -2154,7 +2154,7 @@
    "ats": "ukg",
    "token": "MAC5000MCDW",
    "ok": true,
-   "seen": 235,
+   "seen": 237,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -2284,7 +2284,7 @@
    "ats": "oraclehcm",
    "token": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
    "ok": true,
-   "seen": 574,
+   "seen": 571,
    "kept": 11,
    "error": "",
    "resolved": ""
@@ -2424,7 +2424,7 @@
    "ats": "phenom",
    "token": "careers.opentext.com/us/en",
    "ok": true,
-   "seen": 362,
+   "seen": 358,
    "kept": 4,
    "error": "",
    "resolved": ""
@@ -2524,7 +2524,7 @@
    "ats": "greenhouse",
    "token": "pinterest",
    "ok": true,
-   "seen": 165,
+   "seen": 164,
    "kept": 5,
    "error": "",
    "resolved": ""
@@ -2614,8 +2614,8 @@
    "ats": "pcsx",
    "token": "careers.qualcomm.com",
    "ok": true,
-   "seen": 118,
-   "kept": 11,
+   "seen": 117,
+   "kept": 10,
    "error": "",
    "resolved": ""
   },
@@ -2824,7 +2824,7 @@
    "ats": "greenhouse",
    "token": "samsara",
    "ok": true,
-   "seen": 296,
+   "seen": 298,
    "kept": 4,
    "error": "",
    "resolved": ""
@@ -3254,7 +3254,7 @@
    "ats": "greenhouse",
    "token": "torcrobotics",
    "ok": true,
-   "seen": 50,
+   "seen": 49,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3354,7 +3354,7 @@
    "ats": "greenhouse",
    "token": "unbounce",
    "ok": true,
-   "seen": 3,
+   "seen": 2,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3564,8 +3564,8 @@
    "ats": "rmk",
    "token": "careers.wipro.com",
    "ok": true,
-   "seen": 26,
-   "kept": 7,
+   "seen": 30,
+   "kept": 8,
    "error": "",
    "resolved": ""
   },
