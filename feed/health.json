@@ -1,12 +1,12 @@
 {
  "summary": {
-  "generated_at": "2026-12-01T09:05:08Z",
+  "generated_at": "2026-12-01T10:18:47Z",
   "boards": 365,
   "ok": 332,
   "failed": 33,
-  "jobs_seen": 35068,
-  "jobs_kept": 764,
-  "new_today": 30
+  "jobs_seen": 35139,
+  "jobs_kept": 769,
+  "new_today": 49
  },
  "boards": [
   {
@@ -146,7 +146,7 @@
    "ok": false,
    "seen": 0,
    "kept": 0,
-   "error": "no board found (smartrecruiters:haply:empty board, greenhouse:haply:404, lever:haply:404, ashby:haply:404, bamboohr:haply:JSONDecodeError, recruitee:haply:404, greenhouse:haplyrobotics:404, lever:hapl",
+   "error": "no board found (smartrecruiters:haply:empty board, greenhouse:haply:404, lever:haply:404, ashby:haply:404, workable:haply:429, bamboohr:haply:JSONDecodeError, recruitee:haply:404, greenhouse:haplyrobo",
    "resolved": ""
   },
   {
@@ -166,7 +166,7 @@
    "ok": false,
    "seen": 0,
    "kept": 0,
-   "error": "no board found (smartrecruiters:kinova:empty board, greenhouse:kinova:404, lever:kinova:404, ashby:kinova:404, workable:kinova:404, bamboohr:kinova:JSONDecodeError, recruitee:kinova:404)",
+   "error": "no board found (smartrecruiters:kinova:empty board, greenhouse:kinova:404, lever:kinova:404, ashby:kinova:404, workable:kinova:429, bamboohr:kinova:JSONDecodeError, recruitee:kinova:404)",
    "resolved": ""
   },
   {
@@ -177,6 +177,16 @@
    "seen": 0,
    "kept": 0,
    "error": "no board found (smartrecruiters:mappedin:empty board, greenhouse:mappedin:404, lever:mappedin:404, ashby:mappedin:404, workable:mappedin:404, bamboohr:mappedin:JSONDecodeError, recruitee:mappedin:404)",
+   "resolved": ""
+  },
+  {
+   "company": "Microsoft (careers site)",
+   "ats": "pcsx",
+   "token": "apply.careers.microsoft.com",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
    "resolved": ""
   },
   {
@@ -217,16 +227,6 @@
    "seen": 0,
    "kept": 0,
    "error": "no board found (ashby:ouster:empty board, greenhouse:ouster:404, lever:ouster:404, workable:ouster:429, bamboohr:ouster:JSONDecodeError, recruitee:ouster:404)",
-   "resolved": ""
-  },
-  {
-   "company": "Qualcomm (careers site)",
-   "ats": "pcsx",
-   "token": "careers.qualcomm.com",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
    "resolved": ""
   },
   {
@@ -326,7 +326,7 @@
    "ok": false,
    "seen": 0,
    "kept": 0,
-   "error": "no board found (smartrecruiters:vention:empty board, greenhouse:vention:404, lever:vention:404, ashby:vention:404, bamboohr:vention:JSONDecodeError, recruitee:vention:404)",
+   "error": "no board found (smartrecruiters:vention:empty board, greenhouse:vention:404, lever:vention:404, ashby:vention:404, workable:vention:429, bamboohr:vention:JSONDecodeError, recruitee:vention:404)",
    "resolved": ""
   },
   {
@@ -844,7 +844,7 @@
    "ats": "rmk",
    "token": "careers.brampton.ca",
    "ok": true,
-   "seen": 19,
+   "seen": 15,
    "kept": 1,
    "error": "",
    "resolved": ""
@@ -884,7 +884,7 @@
    "ats": "auto",
    "token": "clickhouse",
    "ok": true,
-   "seen": 207,
+   "seen": 209,
    "kept": 5,
    "error": "",
    "resolved": "ashby:clickhouse"
@@ -914,7 +914,7 @@
    "ats": "rmk",
    "token": "careers.cn.ca",
    "ok": true,
-   "seen": 17,
+   "seen": 7,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1094,8 +1094,8 @@
    "ats": "rmk",
    "token": "careers.deloitte.ca",
    "ok": true,
-   "seen": 303,
-   "kept": 12,
+   "seen": 326,
+   "kept": 13,
    "error": "",
    "resolved": ""
   },
@@ -1224,7 +1224,7 @@
    "ats": "dayforce",
    "token": "dyedurham",
    "ok": true,
-   "seen": 14,
+   "seen": 13,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -1244,7 +1244,7 @@
    "ats": "greenhouse",
    "token": "elastic",
    "ok": true,
-   "seen": 366,
+   "seen": 365,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1324,7 +1324,7 @@
    "ats": "greenhouse",
    "token": "evismart",
    "ok": true,
-   "seen": 7,
+   "seen": 6,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1414,7 +1414,7 @@
    "ats": "oraclehcm",
    "token": "efds.fa.em5.oraclecloud.com",
    "ok": true,
-   "seen": 818,
+   "seen": 821,
    "kept": 2,
    "error": "",
    "resolved": ""
@@ -1434,7 +1434,7 @@
    "ats": "greenhouse",
    "token": "formlabs",
    "ok": true,
-   "seen": 282,
+   "seen": 285,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1624,7 +1624,7 @@
    "ats": "ashby",
    "token": "harvey",
    "ok": true,
-   "seen": 378,
+   "seen": 379,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1734,7 +1734,7 @@
    "ats": "greenhouse",
    "token": "hubspotjobs",
    "ok": true,
-   "seen": 133,
+   "seen": 131,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2004,7 +2004,7 @@
    "ats": "ashby",
    "token": "lightspeedhq",
    "ok": true,
-   "seen": 131,
+   "seen": 132,
    "kept": 2,
    "error": "",
    "resolved": ""
@@ -2190,16 +2190,6 @@
    "resolved": ""
   },
   {
-   "company": "Microsoft (careers site)",
-   "ats": "pcsx",
-   "token": "apply.careers.microsoft.com",
-   "ok": true,
-   "seen": 51,
-   "kept": 8,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "Mila",
    "ats": "workable",
    "token": "mila-2",
@@ -2244,7 +2234,7 @@
    "ats": "greenhouse",
    "token": "mongodb",
    "ok": true,
-   "seen": 419,
+   "seen": 420,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -2294,7 +2284,7 @@
    "ats": "oraclehcm",
    "token": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
    "ok": true,
-   "seen": 554,
+   "seen": 556,
    "kept": 12,
    "error": "",
    "resolved": ""
@@ -2424,7 +2414,7 @@
    "ats": "ashby",
    "token": "openai",
    "ok": true,
-   "seen": 864,
+   "seen": 862,
    "kept": 4,
    "error": "",
    "resolved": ""
@@ -2434,8 +2424,8 @@
    "ats": "phenom",
    "token": "careers.opentext.com/us/en",
    "ok": true,
-   "seen": 356,
-   "kept": 3,
+   "seen": 357,
+   "kept": 5,
    "error": "",
    "resolved": ""
   },
@@ -2464,7 +2454,7 @@
    "ats": "lever",
    "token": "paytm",
    "ok": true,
-   "seen": 191,
+   "seen": 189,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2534,7 +2524,7 @@
    "ats": "greenhouse",
    "token": "pinterest",
    "ok": true,
-   "seen": 159,
+   "seen": 158,
    "kept": 5,
    "error": "",
    "resolved": ""
@@ -2616,6 +2606,16 @@
    "ok": true,
    "seen": 183,
    "kept": 1,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Qualcomm (careers site)",
+   "ats": "pcsx",
+   "token": "careers.qualcomm.com",
+   "ok": true,
+   "seen": 110,
+   "kept": 10,
    "error": "",
    "resolved": ""
   },
@@ -2824,7 +2824,7 @@
    "ats": "greenhouse",
    "token": "samsara",
    "ok": true,
-   "seen": 306,
+   "seen": 307,
    "kept": 4,
    "error": "",
    "resolved": ""
@@ -3014,7 +3014,7 @@
    "ats": "greenhouse",
    "token": "spacex",
    "ok": true,
-   "seen": 3242,
+   "seen": 3243,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3024,7 +3024,7 @@
    "ats": "greenhouse",
    "token": "spire",
    "ok": true,
-   "seen": 23,
+   "seen": 22,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3054,7 +3054,7 @@
    "ats": "greenhouse",
    "token": "stripe",
    "ok": true,
-   "seen": 768,
+   "seen": 767,
    "kept": 18,
    "error": "",
    "resolved": ""
@@ -3564,8 +3564,8 @@
    "ats": "rmk",
    "token": "careers.wipro.com",
    "ok": true,
-   "seen": 23,
-   "kept": 6,
+   "seen": 25,
+   "kept": 7,
    "error": "",
    "resolved": ""
   },
@@ -3614,7 +3614,7 @@
    "ats": "ashby",
    "token": "xero",
    "ok": true,
-   "seen": 115,
+   "seen": 112,
    "kept": 1,
    "error": "",
    "resolved": ""
