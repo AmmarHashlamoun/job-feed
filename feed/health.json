@@ -1,12 +1,12 @@
 {
  "summary": {
-  "generated_at": "2026-12-09T04:26:11Z",
+  "generated_at": "2026-12-09T06:25:40Z",
   "boards": 365,
-  "ok": 282,
-  "failed": 83,
-  "jobs_seen": 33028,
-  "jobs_kept": 644,
-  "new_today": 26
+  "ok": 272,
+  "failed": 93,
+  "jobs_seen": 32726,
+  "jobs_kept": 639,
+  "new_today": 30
  },
  "boards": [
   {
@@ -93,6 +93,26 @@
    "company": "ApplyBoard",
    "ats": "workday",
    "token": "applyboard",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
+   "company": "Aptiv",
+   "ats": "workday",
+   "token": "aptiv",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
+   "company": "Arctic Wolf",
+   "ats": "workday",
+   "token": "arcticwolf",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -210,6 +230,16 @@
    "resolved": ""
   },
   {
+   "company": "Cisco",
+   "ats": "workday",
+   "token": "cisco",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
    "company": "Clearpath (legacy board)",
    "ats": "auto",
    "token": "clearpathrobotics;clearpath",
@@ -273,16 +303,6 @@
    "company": "Enbridge",
    "ats": "workday",
    "token": "enbridge",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Entrust",
-   "ats": "workday",
-   "token": "entrust",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -380,6 +400,16 @@
    "resolved": ""
   },
   {
+   "company": "Intel",
+   "ats": "workday",
+   "token": "intel",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
    "company": "Intellijoint Surgical",
    "ats": "auto",
    "token": "intellijoint",
@@ -430,6 +460,16 @@
    "resolved": ""
   },
   {
+   "company": "Lumentum",
+   "ats": "workday",
+   "token": "lumentum",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
    "company": "Magna",
    "ats": "workday",
    "token": "magna",
@@ -450,9 +490,29 @@
    "resolved": ""
   },
   {
+   "company": "Marvell",
+   "ats": "workday",
+   "token": "marvell",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
    "company": "Marvell (grads)",
    "ats": "workday",
    "token": "marvell",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
+   "company": "Mastercard",
+   "ats": "workday",
+   "token": "mastercard",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -477,6 +537,16 @@
    "seen": 0,
    "kept": 0,
    "error": "no board found (smartrecruiters:northslope:empty board, greenhouse:northslope:404, lever:northslope:404, ashby:northslope:404, workable:northslope:429, bamboohr:northslope:JSONDecodeError, recruitee:n",
+   "resolved": ""
+  },
+  {
+   "company": "NTT DATA",
+   "ats": "workday",
+   "token": "nttlimited",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
    "resolved": ""
   },
   {
@@ -540,6 +610,16 @@
    "resolved": ""
   },
   {
+   "company": "PayPal",
+   "ats": "workday",
+   "token": "paypal",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
    "company": "Rakuten Kobo",
    "ats": "workday",
    "token": "rakuten",
@@ -567,6 +647,16 @@
    "seen": 0,
    "kept": 0,
    "error": "no board found (smartrecruiters:retool:empty board, greenhouse:retool:404, lever:retool:404, ashby:retool:404, workable:retool:429, bamboohr:retool:JSONDecodeError, recruitee:retool:404)",
+   "resolved": ""
+  },
+  {
+   "company": "Revvity",
+   "ats": "workday",
+   "token": "revvity",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
    "resolved": ""
   },
   {
@@ -750,6 +840,16 @@
    "resolved": ""
   },
   {
+   "company": "Trimble",
+   "ats": "workday",
+   "token": "trimble",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
    "company": "Unity",
    "ats": "workday",
    "token": "unitytech",
@@ -914,7 +1014,7 @@
    "ats": "phenom",
    "token": "careers.aircanada.com/ca/en",
    "ok": true,
-   "seen": 50,
+   "seen": 48,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -934,7 +1034,7 @@
    "ats": "dayforce",
    "token": "alectra",
    "ok": true,
-   "seen": 10,
+   "seen": 7,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -975,26 +1075,6 @@
    "token": "andurilindustries",
    "ok": true,
    "seen": 2627,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "Aptiv",
-   "ats": "workday",
-   "token": "aptiv",
-   "ok": true,
-   "seen": 42,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "Arctic Wolf",
-   "ats": "workday",
-   "token": "arcticwolf",
-   "ok": true,
-   "seen": 11,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1064,7 +1144,7 @@
    "ats": "phenom",
    "token": "jobs.bell.ca/ca/en",
    "ok": true,
-   "seen": 54,
+   "seen": 53,
    "kept": 2,
    "error": "",
    "resolved": ""
@@ -1154,7 +1234,7 @@
    "ats": "rmk",
    "token": "jobs.canadapost.ca",
    "ok": true,
-   "seen": 510,
+   "seen": 504,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1184,7 +1264,7 @@
    "ats": "rmk",
    "token": "careers.celestica.com",
    "ok": true,
-   "seen": 76,
+   "seen": 63,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -1210,21 +1290,11 @@
    "resolved": ""
   },
   {
-   "company": "Cisco",
-   "ats": "workday",
-   "token": "cisco",
-   "ok": true,
-   "seen": 30,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "City of Brampton",
    "ats": "rmk",
    "token": "careers.brampton.ca",
    "ok": true,
-   "seen": 11,
+   "seen": 13,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1244,7 +1314,7 @@
    "ats": "rmk",
    "token": "jobs.toronto.ca/jobsatcity",
    "ok": true,
-   "seen": 21,
+   "seen": 20,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1324,7 +1394,7 @@
    "ats": "ashby",
    "token": "cohere",
    "ok": true,
-   "seen": 108,
+   "seen": 109,
    "kept": 15,
    "error": "",
    "resolved": ""
@@ -1394,7 +1464,7 @@
    "ats": "greenhouse",
    "token": "datadog",
    "ok": true,
-   "seen": 395,
+   "seen": 396,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1414,7 +1484,7 @@
    "ats": "dayforce",
    "token": "westerkirk",
    "ok": true,
-   "seen": 79,
+   "seen": 77,
    "kept": 1,
    "error": "",
    "resolved": ""
@@ -1454,8 +1524,8 @@
    "ats": "rmk",
    "token": "careers.deloitte.ca",
    "ok": true,
-   "seen": 322,
-   "kept": 13,
+   "seen": 328,
+   "kept": 17,
    "error": "",
    "resolved": ""
   },
@@ -1640,6 +1710,16 @@
    "resolved": ""
   },
   {
+   "company": "Entrust",
+   "ats": "workday",
+   "token": "entrust",
+   "ok": true,
+   "seen": 7,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "eSentire",
    "ats": "dayforce",
    "token": "esentire",
@@ -1724,7 +1804,7 @@
    "ats": "greenhouse",
    "token": "figma",
    "ok": true,
-   "seen": 142,
+   "seen": 143,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1754,7 +1834,7 @@
    "ats": "oraclehcm",
    "token": "efds.fa.em5.oraclecloud.com",
    "ok": true,
-   "seen": 863,
+   "seen": 861,
    "kept": 1,
    "error": "",
    "resolved": ""
@@ -1904,7 +1984,7 @@
    "ats": "rmk",
    "token": "careers.halton.ca",
    "ok": true,
-   "seen": 13,
+   "seen": 12,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2024,7 +2104,7 @@
    "ats": "rmk",
    "token": "jobs.hydroone.com",
    "ok": true,
-   "seen": 19,
+   "seen": 18,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2044,7 +2124,7 @@
    "ats": "rmk",
    "token": "careers.ieso.ca",
    "ok": true,
-   "seen": 8,
+   "seen": 7,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2096,16 +2176,6 @@
    "ok": true,
    "seen": 107,
    "kept": 2,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "Intel",
-   "ats": "workday",
-   "token": "intel",
-   "ok": true,
-   "seen": 14,
-   "kept": 6,
    "error": "",
    "resolved": ""
   },
@@ -2290,16 +2360,6 @@
    "resolved": ""
   },
   {
-   "company": "Lumentum",
-   "ats": "workday",
-   "token": "lumentum",
-   "ok": true,
-   "seen": 21,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "Lux Capital portfolio",
    "ats": "getro",
    "token": "jobs.luxcapital.com",
@@ -2360,26 +2420,6 @@
    "resolved": ""
   },
   {
-   "company": "Marvell",
-   "ats": "workday",
-   "token": "marvell",
-   "ok": true,
-   "seen": 19,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "Mastercard",
-   "ats": "workday",
-   "token": "mastercard",
-   "ok": true,
-   "seen": 28,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "MDA Space",
    "ats": "ukg",
    "token": "MAC5000MCDW",
@@ -2404,7 +2444,7 @@
    "ats": "oraclehcm",
    "token": "ehtc.fa.ca2.oraclecloud.com",
    "ok": true,
-   "seen": 44,
+   "seen": 38,
    "kept": 2,
    "error": "",
    "resolved": ""
@@ -2444,7 +2484,7 @@
    "ats": "ukg",
    "token": "MNP5000MNPL",
    "ok": true,
-   "seen": 308,
+   "seen": 309,
    "kept": 4,
    "error": "",
    "resolved": ""
@@ -2464,7 +2504,7 @@
    "ats": "greenhouse",
    "token": "mongodb",
    "ok": true,
-   "seen": 433,
+   "seen": 435,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -2474,7 +2514,7 @@
    "ats": "greenhouse",
    "token": "mozilla",
    "ok": true,
-   "seen": 152,
+   "seen": 151,
    "kept": 1,
    "error": "",
    "resolved": ""
@@ -2484,7 +2524,7 @@
    "ats": "workday",
    "token": "navcanada",
    "ok": true,
-   "seen": 4,
+   "seen": 3,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2504,7 +2544,7 @@
    "ats": "oraclehcm",
    "token": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
    "ok": true,
-   "seen": 613,
+   "seen": 611,
    "kept": 11,
    "error": "",
    "resolved": ""
@@ -2515,16 +2555,6 @@
    "token": "notion",
    "ok": true,
    "seen": 172,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "NTT DATA",
-   "ats": "workday",
-   "token": "nttlimited",
-   "ok": true,
-   "seen": 1,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2564,7 +2594,7 @@
    "ats": "greenhouse",
    "token": "okta",
    "ok": true,
-   "seen": 343,
+   "seen": 342,
    "kept": 2,
    "error": "",
    "resolved": ""
@@ -2584,7 +2614,7 @@
    "ats": "rmk",
    "token": "jobs.opg.com",
    "ok": true,
-   "seen": 17,
+   "seen": 15,
    "kept": 2,
    "error": "",
    "resolved": ""
@@ -2604,8 +2634,8 @@
    "ats": "phenom",
    "token": "careers.opentext.com/us/en",
    "ok": true,
-   "seen": 350,
-   "kept": 1,
+   "seen": 349,
+   "kept": 2,
    "error": "",
    "resolved": ""
   },
@@ -2625,16 +2655,6 @@
    "token": "oxa",
    "ok": true,
    "seen": 8,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "PayPal",
-   "ats": "workday",
-   "token": "paypal",
-   "ok": true,
-   "seen": 1,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2714,7 +2734,7 @@
    "ats": "greenhouse",
    "token": "pinterest",
    "ok": true,
-   "seen": 138,
+   "seen": 137,
    "kept": 4,
    "error": "",
    "resolved": ""
@@ -2860,16 +2880,6 @@
    "resolved": "ashby:replit"
   },
   {
-   "company": "Revvity",
-   "ats": "workday",
-   "token": "revvity",
-   "ok": true,
-   "seen": 2,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "Rewind",
    "ats": "ashby",
    "token": "rewind",
@@ -2904,7 +2914,7 @@
    "ats": "greenhouse",
    "token": "robinhood",
    "ok": true,
-   "seen": 179,
+   "seen": 180,
    "kept": 5,
    "error": "",
    "resolved": ""
@@ -2924,7 +2934,7 @@
    "ats": "rmk",
    "token": "jobs.rogers.com",
    "ok": true,
-   "seen": 122,
+   "seen": 123,
    "kept": 5,
    "error": "",
    "resolved": ""
@@ -2964,7 +2974,7 @@
    "ats": "greenhouse",
    "token": "samsara",
    "ok": true,
-   "seen": 307,
+   "seen": 308,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -3054,7 +3064,7 @@
    "ats": "ashby",
    "token": "skydio",
    "ok": true,
-   "seen": 186,
+   "seen": 187,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3124,7 +3134,7 @@
    "ats": "greenhouse",
    "token": "spacex",
    "ok": true,
-   "seen": 3401,
+   "seen": 3402,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3144,8 +3154,8 @@
    "ats": "lever",
    "token": "spotify",
    "ok": true,
-   "seen": 104,
-   "kept": 3,
+   "seen": 0,
+   "kept": 0,
    "error": "",
    "resolved": ""
   },
@@ -3254,7 +3264,7 @@
    "ats": "greenhouse",
    "token": "tenstorrent",
    "ok": true,
-   "seen": 144,
+   "seen": 145,
    "kept": 9,
    "error": "",
    "resolved": ""
@@ -3324,7 +3334,7 @@
    "ats": "rmk",
    "token": "jobs.torontohydro.com",
    "ok": true,
-   "seen": 21,
+   "seen": 22,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3336,16 +3346,6 @@
    "ok": true,
    "seen": 15,
    "kept": 2,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "Trimble",
-   "ats": "workday",
-   "token": "trimble",
-   "ok": true,
-   "seen": 5,
-   "kept": 0,
    "error": "",
    "resolved": ""
   },
@@ -3374,7 +3374,7 @@
    "ats": "greenhouse",
    "token": "twilio",
    "ok": true,
-   "seen": 99,
+   "seen": 100,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3414,7 +3414,7 @@
    "ats": "rmk",
    "token": "jobs.utoronto.ca",
    "ok": true,
-   "seen": 172,
+   "seen": 166,
    "kept": 2,
    "error": "",
    "resolved": ""
@@ -3614,7 +3614,7 @@
    "ats": "ashby",
    "token": "xero",
    "ok": true,
-   "seen": 106,
+   "seen": 107,
    "kept": 1,
    "error": "",
    "resolved": ""
