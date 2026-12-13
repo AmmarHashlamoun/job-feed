@@ -1,11 +1,11 @@
 {
  "summary": {
-  "generated_at": "2026-12-13T08:16:39Z",
+  "generated_at": "2026-12-13T09:33:29Z",
   "boards": 365,
-  "ok": 281,
-  "failed": 84,
-  "jobs_seen": 33021,
-  "jobs_kept": 662,
+  "ok": 273,
+  "failed": 92,
+  "jobs_seen": 32898,
+  "jobs_kept": 659,
   "new_today": 15
  },
  "boards": [
@@ -30,19 +30,9 @@
    "resolved": ""
   },
   {
-   "company": "Adobe",
+   "company": "Altera",
    "ats": "workday",
-   "token": "adobe",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Analog Devices",
-   "ats": "workday",
-   "token": "analogdevices",
+   "token": "altera",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -200,6 +190,16 @@
    "resolved": ""
   },
   {
+   "company": "Centric Software",
+   "ats": "workday",
+   "token": "centricsoftware",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
    "company": "Ciena",
    "ats": "workday",
    "token": "ciena",
@@ -300,6 +300,16 @@
    "resolved": ""
   },
   {
+   "company": "Entrust",
+   "ats": "workday",
+   "token": "entrust",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
    "company": "Fleet Robotics",
    "ats": "auto",
    "token": "fleetrobotics",
@@ -320,9 +330,29 @@
    "resolved": ""
   },
   {
+   "company": "GE Vernova",
+   "ats": "workday",
+   "token": "gevernova",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
    "company": "General Motors",
    "ats": "workday",
    "token": "generalmotors",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
+   "company": "Genesys",
+   "ats": "workday",
+   "token": "genesys",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -480,6 +510,16 @@
    "resolved": ""
   },
   {
+   "company": "Mastercard",
+   "ats": "workday",
+   "token": "mastercard",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
    "company": "Motorola Solutions",
    "ats": "workday",
    "token": "motorolasolutions",
@@ -530,6 +570,16 @@
    "resolved": ""
   },
   {
+   "company": "NVIDIA",
+   "ats": "workday",
+   "token": "nvidia",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
    "company": "OLG",
    "ats": "workday",
    "token": "olg",
@@ -560,9 +610,19 @@
    "resolved": ""
   },
   {
-   "company": "Red Hat",
+   "company": "PayPal",
    "ats": "workday",
-   "token": "redhat",
+   "token": "paypal",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
+   "company": "Rakuten Kobo",
+   "ats": "workday",
+   "token": "rakuten",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -580,6 +640,16 @@
    "resolved": ""
   },
   {
+   "company": "Revvity",
+   "ats": "workday",
+   "token": "revvity",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
    "company": "Rockwell Automation",
    "ats": "workday",
    "token": "rockwellautomation",
@@ -593,6 +663,16 @@
    "company": "Rockwell Automation (OTTO, Clearpath) early careers",
    "ats": "workday",
    "token": "rockwellautomation",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
+   "company": "RTX (Collins, Pratt)",
+   "ats": "workday",
+   "token": "globalhr",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -900,6 +980,16 @@
    "resolved": ""
   },
   {
+   "company": "Adobe",
+   "ats": "workday",
+   "token": "adobe",
+   "ok": true,
+   "seen": 1,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "AeroVect",
    "ats": "ashby",
    "token": "aerovect",
@@ -950,21 +1040,11 @@
    "resolved": ""
   },
   {
-   "company": "Altera",
-   "ats": "workday",
-   "token": "altera",
-   "ok": true,
-   "seen": 8,
-   "kept": 3,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "Amazon (incl. Robotics)",
    "ats": "amazon",
    "token": "amazon",
    "ok": true,
-   "seen": 340,
+   "seen": 339,
    "kept": 47,
    "error": "",
    "resolved": ""
@@ -986,6 +1066,16 @@
    "ok": true,
    "seen": 73,
    "kept": 9,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Analog Devices",
+   "ats": "workday",
+   "token": "analogdevices",
+   "ok": true,
+   "seen": 5,
+   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -1190,16 +1280,6 @@
    "resolved": ""
   },
   {
-   "company": "Centric Software",
-   "ats": "workday",
-   "token": "centricsoftware",
-   "ok": true,
-   "seen": 3,
-   "kept": 1,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "Cerebras",
    "ats": "ashby",
    "token": "cerebras",
@@ -1214,7 +1294,7 @@
    "ats": "rmk",
    "token": "careers.brampton.ca",
    "ok": true,
-   "seen": 13,
+   "seen": 16,
    "kept": 1,
    "error": "",
    "resolved": ""
@@ -1274,7 +1354,7 @@
    "ats": "rmk",
    "token": "careers.cn.ca",
    "ok": true,
-   "seen": 22,
+   "seen": 23,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1444,8 +1524,8 @@
    "ats": "rmk",
    "token": "careers.deloitte.ca",
    "ok": true,
-   "seen": 353,
-   "kept": 17,
+   "seen": 368,
+   "kept": 20,
    "error": "",
    "resolved": ""
   },
@@ -1534,7 +1614,7 @@
    "ats": "greenhouse",
    "token": "doordashusa",
    "ok": true,
-   "seen": 401,
+   "seen": 400,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1625,16 +1705,6 @@
    "token": "enghouse",
    "ok": true,
    "seen": 4,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "Entrust",
-   "ats": "workday",
-   "token": "entrust",
-   "ok": true,
-   "seen": 8,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1800,32 +1870,12 @@
    "resolved": ""
   },
   {
-   "company": "GE Vernova",
-   "ats": "workday",
-   "token": "gevernova",
-   "ok": true,
-   "seen": 22,
-   "kept": 1,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "General Dynamics Mission Systems",
    "ats": "smartrecruiters",
    "token": "GDMSI",
    "ok": true,
    "seen": 38,
    "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "Genesys",
-   "ats": "workday",
-   "token": "genesys",
-   "ok": true,
-   "seen": 3,
-   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -2360,16 +2410,6 @@
    "resolved": ""
   },
   {
-   "company": "Mastercard",
-   "ats": "workday",
-   "token": "mastercard",
-   "ok": true,
-   "seen": 29,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "MDA Space",
    "ats": "ukg",
    "token": "MAC5000MCDW",
@@ -2494,7 +2534,7 @@
    "ats": "oraclehcm",
    "token": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
    "ok": true,
-   "seen": 628,
+   "seen": 627,
    "kept": 11,
    "error": "",
    "resolved": ""
@@ -2530,16 +2570,6 @@
    "resolved": ""
   },
   {
-   "company": "NVIDIA",
-   "ats": "workday",
-   "token": "nvidia",
-   "ok": true,
-   "seen": 17,
-   "kept": 1,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "Ocado Technology (Kindred)",
    "ats": "ashby",
    "token": "kindred",
@@ -2554,7 +2584,7 @@
    "ats": "greenhouse",
    "token": "okta",
    "ok": true,
-   "seen": 343,
+   "seen": 342,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -2595,7 +2625,7 @@
    "token": "careers.opentext.com/us/en",
    "ok": true,
    "seen": 339,
-   "kept": 0,
+   "kept": 2,
    "error": "",
    "resolved": ""
   },
@@ -2615,16 +2645,6 @@
    "token": "oxa",
    "ok": true,
    "seen": 8,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "PayPal",
-   "ats": "workday",
-   "token": "paypal",
-   "ok": true,
-   "seen": 6,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2820,12 +2840,12 @@
    "resolved": ""
   },
   {
-   "company": "Rakuten Kobo",
+   "company": "Red Hat",
    "ats": "workday",
-   "token": "rakuten",
+   "token": "redhat",
    "ok": true,
-   "seen": 12,
-   "kept": 1,
+   "seen": 2,
+   "kept": 0,
    "error": "",
    "resolved": ""
   },
@@ -2858,16 +2878,6 @@
    "kept": 0,
    "error": "",
    "resolved": "ashby:replit"
-  },
-  {
-   "company": "Revvity",
-   "ats": "workday",
-   "token": "revvity",
-   "ok": true,
-   "seen": 2,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
   },
   {
    "company": "Rewind",
@@ -2935,16 +2945,6 @@
    "token": "rose-rocket",
    "ok": true,
    "seen": 0,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "RTX (Collins, Pratt)",
-   "ats": "workday",
-   "token": "globalhr",
-   "ok": true,
-   "seen": 33,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3584,7 +3584,7 @@
    "ats": "rmk",
    "token": "careers.wipro.com",
    "ok": true,
-   "seen": 30,
+   "seen": 27,
    "kept": 11,
    "error": "",
    "resolved": ""
