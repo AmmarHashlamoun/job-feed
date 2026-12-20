@@ -1,12 +1,12 @@
 {
  "summary": {
-  "generated_at": "2026-12-19T22:39:08Z",
+  "generated_at": "2026-12-20T00:25:48Z",
   "boards": 365,
-  "ok": 274,
-  "failed": 91,
-  "jobs_seen": 31681,
-  "jobs_kept": 603,
-  "new_today": 41
+  "ok": 284,
+  "failed": 81,
+  "jobs_seen": 32585,
+  "jobs_kept": 636,
+  "new_today": 43
  },
  "boards": [
   {
@@ -100,9 +100,9 @@
    "resolved": ""
   },
   {
-   "company": "Aptiv",
+   "company": "ApplyBoard",
    "ats": "workday",
-   "token": "aptiv",
+   "token": "applyboard",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -110,9 +110,9 @@
    "resolved": ""
   },
   {
-   "company": "Arctic Wolf",
+   "company": "Aptiv",
    "ats": "workday",
-   "token": "arcticwolf",
+   "token": "aptiv",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -200,26 +200,6 @@
    "resolved": ""
   },
   {
-   "company": "Capgemini",
-   "ats": "rmk",
-   "token": "careers.capgemini.com",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "<urlopen error timed out>",
-   "resolved": ""
-  },
-  {
-   "company": "Celestica",
-   "ats": "rmk",
-   "token": "careers.celestica.com",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "<urlopen error timed out>",
-   "resolved": ""
-  },
-  {
    "company": "Ciena",
    "ats": "workday",
    "token": "ciena",
@@ -280,16 +260,6 @@
    "resolved": ""
   },
   {
-   "company": "Danaher (SCIEX)",
-   "ats": "workday",
-   "token": "danaher",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "Dejero",
    "ats": "auto",
    "token": "dejero",
@@ -320,13 +290,13 @@
    "resolved": ""
   },
   {
-   "company": "EY Canada",
-   "ats": "rmk",
-   "token": "careers.ey.com",
+   "company": "Entrust",
+   "ats": "workday",
+   "token": "entrust",
    "ok": false,
    "seen": 0,
    "kept": 0,
-   "error": "<urlopen error timed out>",
+   "error": "HTTP 429",
    "resolved": ""
   },
   {
@@ -370,16 +340,6 @@
    "resolved": ""
   },
   {
-   "company": "Genesys",
-   "ats": "workday",
-   "token": "genesys",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "Haply Robotics",
    "ats": "auto",
    "token": "haply;haplyrobotics",
@@ -413,6 +373,16 @@
    "company": "HPE",
    "ats": "workday",
    "token": "hpe",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
+   "company": "Intel",
+   "ats": "workday",
+   "token": "intel",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -590,16 +560,6 @@
    "resolved": ""
   },
   {
-   "company": "NVIDIA",
-   "ats": "workday",
-   "token": "nvidia",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "OLG",
    "ats": "workday",
    "token": "olg",
@@ -610,9 +570,9 @@
    "resolved": ""
   },
   {
-   "company": "Ontario Teachers' Pension Plan",
+   "company": "Ontario Health",
    "ats": "workday",
-   "token": "otppb",
+   "token": "oh",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -660,39 +620,9 @@
    "resolved": ""
   },
   {
-   "company": "Rockwell Automation",
+   "company": "Revvity",
    "ats": "workday",
-   "token": "rockwellautomation",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Rockwell Automation (OTTO, Clearpath) early careers",
-   "ats": "workday",
-   "token": "rockwellautomation",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "RTX (Collins, Pratt)",
-   "ats": "workday",
-   "token": "globalhr",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Semtech",
-   "ats": "workday",
-   "token": "semtech",
+   "token": "revvity",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -707,6 +637,16 @@
    "seen": 0,
    "kept": 0,
    "error": "no board found (smartrecruiters:snapchat:empty board, greenhouse:snapchat:404, lever:snapchat:404, ashby:snapchat:404, bamboohr:snapchat:JSONDecodeError, recruitee:snapchat:404, greenhouse:snap:404, l",
+   "resolved": ""
+  },
+  {
+   "company": "SOTI",
+   "ats": "workday",
+   "token": "soti",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
    "resolved": ""
   },
   {
@@ -770,16 +710,6 @@
    "resolved": ""
   },
   {
-   "company": "Thomson Reuters",
-   "ats": "workday",
-   "token": "thomsonreuters",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "Thoughtworks",
    "ats": "greenhouse",
    "token": "thoughtworks",
@@ -800,16 +730,6 @@
    "resolved": ""
   },
   {
-   "company": "Trend Micro",
-   "ats": "workday",
-   "token": "trendmicro",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "Trexo Robotics",
    "ats": "auto",
    "token": "trexorobotics;trexo",
@@ -817,16 +737,6 @@
    "seen": 0,
    "kept": 0,
    "error": "no board found (smartrecruiters:trexorobotics:empty board, greenhouse:trexorobotics:404, lever:trexorobotics:404, ashby:trexorobotics:404, workable:trexorobotics:404, bamboohr:trexorobotics:JSONDecode",
-   "resolved": ""
-  },
-  {
-   "company": "Trimble",
-   "ats": "workday",
-   "token": "trimble",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
    "resolved": ""
   },
   {
@@ -901,16 +811,6 @@
   },
   {
    "company": "Workday",
-   "ats": "workday",
-   "token": "workday",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Workday (all roles)",
    "ats": "workday",
    "token": "workday",
    "ok": false,
@@ -995,7 +895,7 @@
    "token": "careers.aircanada.com/ca/en",
    "ok": true,
    "seen": 45,
-   "kept": 3,
+   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -1050,11 +950,11 @@
    "resolved": ""
   },
   {
-   "company": "ApplyBoard",
+   "company": "Arctic Wolf",
    "ats": "workday",
-   "token": "applyboard",
+   "token": "arcticwolf",
    "ok": true,
-   "seen": 3,
+   "seen": 10,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1240,6 +1140,26 @@
    "resolved": ""
   },
   {
+   "company": "Capgemini",
+   "ats": "rmk",
+   "token": "careers.capgemini.com",
+   "ok": true,
+   "seen": 89,
+   "kept": 12,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Celestica",
+   "ats": "rmk",
+   "token": "careers.celestica.com",
+   "ok": true,
+   "seen": 74,
+   "kept": 5,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Centric Software",
    "ats": "workday",
    "token": "centricsoftware",
@@ -1420,6 +1340,16 @@
    "resolved": ""
   },
   {
+   "company": "Danaher (SCIEX)",
+   "ats": "workday",
+   "token": "danaher",
+   "ok": true,
+   "seen": 38,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Databricks",
    "ats": "greenhouse",
    "token": "databricks",
@@ -1494,7 +1424,7 @@
    "ats": "rmk",
    "token": "careers.deloitte.ca",
    "ok": true,
-   "seen": 352,
+   "seen": 355,
    "kept": 22,
    "error": "",
    "resolved": ""
@@ -1680,16 +1610,6 @@
    "resolved": ""
   },
   {
-   "company": "Entrust",
-   "ats": "workday",
-   "token": "entrust",
-   "ok": true,
-   "seen": 8,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "eSentire",
    "ats": "dayforce",
    "token": "esentire",
@@ -1716,6 +1636,16 @@
    "ok": true,
    "seen": 7,
    "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "EY Canada",
+   "ats": "rmk",
+   "token": "careers.ey.com",
+   "ok": true,
+   "seen": 451,
+   "kept": 9,
    "error": "",
    "resolved": ""
   },
@@ -1794,7 +1724,7 @@
    "ats": "oraclehcm",
    "token": "efds.fa.em5.oraclecloud.com",
    "ok": true,
-   "seen": 835,
+   "seen": 833,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -1846,6 +1776,16 @@
    "ok": true,
    "seen": 34,
    "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Genesys",
+   "ats": "workday",
+   "token": "genesys",
+   "ok": true,
+   "seen": 2,
+   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -2136,16 +2076,6 @@
    "ok": true,
    "seen": 82,
    "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "Intel",
-   "ats": "workday",
-   "token": "intel",
-   "ok": true,
-   "seen": 5,
-   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -2540,6 +2470,16 @@
    "resolved": ""
   },
   {
+   "company": "NVIDIA",
+   "ats": "workday",
+   "token": "nvidia",
+   "ok": true,
+   "seen": 18,
+   "kept": 1,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Ocado Technology (Kindred)",
    "ats": "ashby",
    "token": "kindred",
@@ -2570,22 +2510,22 @@
    "resolved": ""
   },
   {
-   "company": "Ontario Health",
-   "ats": "workday",
-   "token": "oh",
-   "ok": true,
-   "seen": 10,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "Ontario Power Generation",
    "ats": "rmk",
    "token": "jobs.opg.com",
    "ok": true,
    "seen": 16,
    "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Ontario Teachers' Pension Plan",
+   "ats": "workday",
+   "token": "otppb",
+   "ok": true,
+   "seen": 25,
+   "kept": 2,
    "error": "",
    "resolved": ""
   },
@@ -2604,7 +2544,7 @@
    "ats": "phenom",
    "token": "careers.opentext.com/us/en",
    "ok": true,
-   "seen": 326,
+   "seen": 324,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2850,16 +2790,6 @@
    "resolved": "ashby:replit"
   },
   {
-   "company": "Revvity",
-   "ats": "workday",
-   "token": "revvity",
-   "ok": true,
-   "seen": 1,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "Rewind",
    "ats": "ashby",
    "token": "rewind",
@@ -2910,11 +2840,31 @@
    "resolved": ""
   },
   {
+   "company": "Rockwell Automation",
+   "ats": "workday",
+   "token": "rockwellautomation",
+   "ok": true,
+   "seen": 16,
+   "kept": 2,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Rockwell Automation (OTTO, Clearpath) early careers",
+   "ats": "workday",
+   "token": "rockwellautomation",
+   "ok": true,
+   "seen": 4,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Rogers Communications",
    "ats": "rmk",
    "token": "jobs.rogers.com",
    "ok": true,
-   "seen": 112,
+   "seen": 111,
    "kept": 6,
    "error": "",
    "resolved": ""
@@ -2925,6 +2875,16 @@
    "token": "rose-rocket",
    "ok": true,
    "seen": 0,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "RTX (Collins, Pratt)",
+   "ats": "workday",
+   "token": "globalhr",
+   "ok": true,
+   "seen": 36,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2954,7 +2914,7 @@
    "ats": "greenhouse",
    "token": "samsara",
    "ok": true,
-   "seen": 313,
+   "seen": 312,
    "kept": 5,
    "error": "",
    "resolved": ""
@@ -2995,6 +2955,16 @@
    "token": "scaleai",
    "ok": true,
    "seen": 152,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Semtech",
+   "ats": "workday",
+   "token": "semtech",
+   "ok": true,
+   "seen": 26,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3095,16 +3065,6 @@
    "token": "sophos",
    "ok": true,
    "seen": 0,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "SOTI",
-   "ats": "workday",
-   "token": "soti",
-   "ok": true,
-   "seen": 16,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3300,6 +3260,16 @@
    "resolved": ""
   },
   {
+   "company": "Thomson Reuters",
+   "ats": "workday",
+   "token": "thomsonreuters",
+   "ok": true,
+   "seen": 117,
+   "kept": 1,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Together AI",
    "ats": "greenhouse",
    "token": "togetherai",
@@ -3340,12 +3310,32 @@
    "resolved": ""
   },
   {
+   "company": "Trend Micro",
+   "ats": "workday",
+   "token": "trendmicro",
+   "ok": true,
+   "seen": 12,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "TribalScale",
    "ats": "greenhouse",
    "token": "tribalscale",
    "ok": true,
    "seen": 12,
    "kept": 1,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Trimble",
+   "ats": "workday",
+   "token": "trimble",
+   "ok": true,
+   "seen": 8,
+   "kept": 0,
    "error": "",
    "resolved": ""
   },
@@ -3584,8 +3574,18 @@
    "ats": "rmk",
    "token": "careers.wipro.com",
    "ok": true,
-   "seen": 24,
+   "seen": 23,
    "kept": 5,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Workday (all roles)",
+   "ats": "workday",
+   "token": "workday",
+   "ok": true,
+   "seen": 25,
+   "kept": 2,
    "error": "",
    "resolved": ""
   },
