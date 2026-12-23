@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T10:55:53Z",
- "count": 622,
+ "generated_at": "2026-12-23T00:12:58Z",
+ "count": 626,
  "jobs": [
   {
    "id": "rmk:careers.wipro.com:221731",
@@ -29,7 +29,577 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "workday:unitytech:JOBREQ-2616392-1",
+   "id": "ashby:top-hat:1b8f1f0f-7361-4183-a30e-282f82b5b599",
+   "min_years": 2,
+   "years_text": "through aligning and guiding others   - 2+ years of experience in application secu",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "rest",
+    "aws",
+    "gcp",
+    "terraform"
+   ],
+   "skills_has": [
+    "rest"
+   ],
+   "skills_learning": [],
+   "skills_missing": [
+    "aws",
+    "gcp",
+    "terraform"
+   ],
+   "requirements": "About You: | - You’re familiar with modern security practices and technologies | - You understand security in a cloud provider context (we use primarily AWS with some GCP services as well) and can help move us toward a Zero Trust architecture | - Familiar with managing infrastructure as code with automation tools such as Terraform | - Able to achieve results as an individual contributor as well as through aligning and guiding others | - 2+ years of experience in application security or related fields, with a strong ability to collaborate with application development teams. | - Proficient in threat modeling, architecture design review processes, and familiar with common attack vectors and exploitation techniques. | - Strong communication skills, capable of articulating security concerns and solutions to both technical and non-technical stakeholders. | - Knowledge of development securit",
+   "student_rule": "",
+   "company": "Top Hat",
+   "title": "Associate Security Engineer",
+   "via": "",
+   "location": "Canada (remote)",
+   "url": "https://jobs.ashbyhq.com/top-hat/1b8f1f0f-7361-4183-a30e-282f82b5b599",
+   "ats": "ashby",
+   "posted": "2026-12-22",
+   "level_hint": "junior",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "getro:jobs.techstars.com:103798817",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "python",
+    "sql",
+    "api",
+    "docker",
+    "kubernetes"
+   ],
+   "skills_has": [
+    "python",
+    "sql",
+    "api"
+   ],
+   "skills_learning": [],
+   "skills_missing": [
+    "docker",
+    "kubernetes"
+   ],
+   "requirements": "Python (Programming Language) SQL (Programming Language) Docker Container Kubernetes DevOps API Management Artificial Intelligence Systems",
+   "student_rule": "",
+   "company": "telnyx",
+   "title": "Forward Deployed Engineer, GTM (RevOps)",
+   "via": "Techstars portfolio",
+   "location": "United States; Canada; Brazil; Dublin, Ireland; London, UK",
+   "url": "https://boards.greenhouse.io/telnyx54/jobs/8240985003",
+   "ats": "getro",
+   "posted": "",
+   "level_hint": "unlevelled",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "getro:www1.communitech.ca:103780368",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "python",
+    "java",
+    "javascript",
+    "sql",
+    "html",
+    "css",
+    "c++",
+    "c",
+    "c#"
+   ],
+   "skills_has": [
+    "python",
+    "java",
+    "javascript",
+    "sql",
+    "html",
+    "css"
+   ],
+   "skills_learning": [
+    "c++"
+   ],
+   "skills_missing": [
+    "c",
+    "c#"
+   ],
+   "requirements": "C (Programming Language) C++ (Programming Language) C# (Programming Language) Java (Programming Language) JavaScript (Programming Language) Python (Programming Language) HTML5 CSS Codes JSON XML Schema SQL (Programming Language) Subversion Github",
+   "student_rule": "",
+   "company": "Teachworks",
+   "title": "Software Developer",
+   "via": "Communitech Work In Tech board",
+   "location": "Markham, ON, Canada",
+   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/Software-Developer_R55667",
+   "ats": "getro",
+   "posted": "",
+   "level_hint": "unlevelled",
+   "remote": false,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "getro:www1.communitech.ca:103780366",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "python",
+    "java",
+    "typescript",
+    "javascript",
+    "api",
+    "c#"
+   ],
+   "skills_has": [
+    "python",
+    "java",
+    "typescript",
+    "javascript",
+    "api"
+   ],
+   "skills_learning": [],
+   "skills_missing": [
+    "c#"
+   ],
+   "requirements": "Python (Programming Language) JavaScript (Programming Language) TypeScript Java (Programming Language) C# (Programming Language) Artificial Intelligence Software Development API Management Object Databases Web Technologies Certificates",
+   "student_rule": "",
+   "company": "Teachworks",
+   "title": "AI Software Engineering Intern",
+   "via": "Communitech Work In Tech board",
+   "location": "Markham, ON, Canada",
+   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
+   "ats": "getro",
+   "posted": "",
+   "level_hint": "intern",
+   "remote": false,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "greenhouse:tailscale:4766339005",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "postgresql",
+    "api",
+    "go",
+    "kubernetes",
+    "mongodb",
+    "distributed systems"
+   ],
+   "skills_has": [
+    "postgresql",
+    "api"
+   ],
+   "skills_learning": [],
+   "skills_missing": [
+    "go",
+    "kubernetes",
+    "mongodb",
+    "distributed systems"
+   ],
+   "requirements": "qualifications. We encourage you to help us break that statistic! | About Tailscale | Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. | About the Role | We’re looking for a Software Engineer to join Tailscale’s Privileged Access Management team and help build the application-aware proxies that securely connect people to critical infrastructure. | We design, build, and support application-aware proxies for protocols s",
+   "student_rule": "",
+   "company": "Tailscale",
+   "title": "Software Engineer, Privileged Access Management and Proxies",
+   "via": "",
+   "location": "Remote (Canada)",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766339005",
+   "ats": "greenhouse",
+   "posted": "2026-12-22",
+   "level_hint": "unlevelled",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "greenhouse:tailscale:4766345005",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "sql",
+    "api",
+    "go",
+    "terraform",
+    "distributed systems"
+   ],
+   "skills_has": [
+    "sql",
+    "api"
+   ],
+   "skills_learning": [],
+   "skills_missing": [
+    "go",
+    "terraform",
+    "distributed systems"
+   ],
+   "requirements": "qualifications. We encourage you to help us break that statistic! | About Tailscale | Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. | About the Role | We're hiring backend engineers to build the services behind Tailscale's product: identity, access, logging, APIs, billing and the control plane that coordinates every tailnet. You'll apply once and interview on one shared loop. Then we'll match you to the team that b",
+   "student_rule": "",
+   "company": "Tailscale",
+   "title": "Software Engineer, Backend",
+   "via": "",
+   "location": "Remote (Canada)",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766345005",
+   "ats": "greenhouse",
+   "posted": "2026-12-22",
+   "level_hint": "unlevelled",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "ashby:snowflake:985889d2-d7a7-4ca4-9e4c-946d08e14655",
+   "min_years": 5,
+   "years_text": "DAY ONE WE WILL EXPECT YOU TO HAVE:   - 5+ years of industry experience, within a pre-sales",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "python",
+    "sql"
+   ],
+   "skills_has": [
+    "python",
+    "sql"
+   ],
+   "skills_learning": [],
+   "skills_missing": [],
+   "requirements": "preferred. Masters in DataScience or Business Administration is a plus. | - Experience with GSIs (EY, Deloitte, Accenture, etc), would be beneficial, but not required | - Expect approximately 30% travel within Southeast Region of United States | ABOUT OUR TEAM: | Our Solution Engineers are customer-obsessed data practitioners. We believe in rigorous discovery before prescribing solutions, we stay honest about what Snowflake can and can't do, and we hold ourselves accountable to outcomes — not just demos. We love to learn, give and receive direct feedback, and are relentless about making our customers' data more accessible, reliable, and valuable. If you have strong opinions about data architecture and enjoy proving them with working code, you'll fit right in. | ABOUT SNOWFLAKE: | Snowflake started with a clear vision: make modern data warehousing effective, affordable, and accessible t",
+   "student_rule": "",
+   "company": "Snowflake",
+   "title": "Solution Engineer",
+   "via": "",
+   "location": "US-NY-New York; US-GA-Remote; Miami, FL; US-IL-Chicago-MSO; US-TX-Remote; US-MA-Boston; US, Remote; CA-Ontario-Toronto; US-CA-Remote; New York, New York, United States",
+   "url": "https://jobs.ashbyhq.com/snowflake/985889d2-d7a7-4ca4-9e4c-946d08e14655",
+   "ats": "ashby",
+   "posted": "2026-12-22",
+   "level_hint": "unlevelled",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "greenhouse:samsara:7992889",
+   "min_years": 4,
+   "years_text": "Statistics, or a related discipline.   4+ years experience in a data engineeri",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "python",
+    "sql",
+    "git",
+    "rest",
+    "api",
+    "aws",
+    "gcp",
+    "azure",
+    "spark",
+    "embedded"
+   ],
+   "skills_has": [
+    "python",
+    "sql",
+    "git",
+    "rest",
+    "api"
+   ],
+   "skills_learning": [],
+   "skills_missing": [
+    "aws",
+    "gcp",
+    "azure",
+    "spark",
+    "embedded"
+   ],
+   "requirements": "requirements, including customer-facing data sets. | Collaborate closely with cross-functional teams such as Data Science & Analytics, AI/ML, and other Data Engineers to ensure high-quality data for diverse purposes from causal inference, model training, and dashboarding. | Champion, role model, and embed Samsara’s cultural principles (Focus on Customer Success, Build for the Long Term, Adopt a Growth Mindset, Be Inclusive, Win as a Team) as we scale globally and across new offices. | Minimum requirements for the role: | BA / MS degree in Computer Science, Statistics, or a related discipline. | 4+ years experience in a data engineering-focused role. | Demonstrated experience in designing data models at scale. | Proficiency in building ETL pipelines to handle large volumes of data. | Experience with Spark-based data platforms. | Strong command of at least one data orchestration tool",
+   "student_rule": "",
+   "company": "Samsara",
+   "title": "Data Engineer",
+   "via": "",
+   "location": "Remote - Canada",
+   "url": "https://www.samsara.com/company/careers/roles/7992889?gh_jid=7992889",
+   "ats": "greenhouse",
+   "posted": "2026-12-22",
+   "level_hint": "unlevelled",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "C",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "lever:pointclickcare:028f90e1-8cfb-49e0-b81b-0e5d0598e542",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "java",
+    "sql",
+    "git",
+    "bash",
+    "rest"
+   ],
+   "skills_has": [
+    "java",
+    "sql",
+    "git",
+    "bash",
+    "rest"
+   ],
+   "skills_learning": [],
+   "skills_missing": [],
+   "requirements": "Required Skills & Qualifications: | Advanced SQL in Microsoft SQL Server: writing set-based inserts, updates, and deletes across many related tables; using transactions and error handling so a failed change rolls back cleanly; backing up affected data and validating results before and after; and breaking large changes into batches | Experience working in a complex relational database: you can trace how the application's screens map to its tables, and the reverse | Experience making production data changes carefully: you confirm the scope of every change before you run it, and you understand any script, whether from a teammate, Git, or an AI tool, well enough to explain what it changes and why | Experience explaining technical options and risks to people who aren't technical | Preferred Experience: | Experience with healthcare data, such as EHR, clinical, or billing data, especially in lo",
+   "student_rule": "",
+   "company": "PointClickCare",
+   "title": "Database Analyst, Data Operations (SQL Server)",
+   "via": "",
+   "location": "Remote or Mississauga; Canada",
+   "url": "https://jobs.lever.co/pointclickcare/028f90e1-8cfb-49e0-b81b-0e5d0598e542",
+   "ats": "lever",
+   "posted": "2026-12-22",
+   "level_hint": "unlevelled",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "getro:techjobs.marsdd.com:102254656",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "rest",
+    "api"
+   ],
+   "skills_has": [
+    "rest",
+    "api"
+   ],
+   "skills_learning": [],
+   "skills_missing": [],
+   "requirements": "Conversational AI Business Process Automation Enterprise Integration RESTful API Technical Documentation",
+   "student_rule": "",
+   "company": "Obsidi",
+   "title": "Microsoft Copilot Studio Developer",
+   "via": "MaRS tech jobs board",
+   "location": "Toronto, ON, Canada",
+   "url": "https://cgi.njoyn.com/CORP/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1226-0420&BRID=1355797&lang=1",
+   "ats": "getro",
+   "posted": "",
+   "level_hint": "unlevelled",
+   "remote": false,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "getro:techjobs.marsdd.com:100985086",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "azure"
+   ],
+   "skills_has": [],
+   "skills_learning": [],
+   "skills_missing": [
+    "azure"
+   ],
+   "requirements": "Enterprise Architecture General Security Regulatory Compliance Risk Management Cloud Infrastructure DevSecOps Vulnerability Management Microsoft Azure DevOps Infrastructure as Code (IaC)",
+   "student_rule": "",
+   "company": "Obsidi",
+   "title": "Enterprise Architect, AI Engineering - Security & Compliance",
+   "via": "MaRS tech jobs board",
+   "location": "Toronto, ON, Canada",
+   "url": "https://careers.kpmg.ca/jobs/34078?lang=en-us&iis=KPMG+Partnerships&iisn=Obsidi",
+   "ats": "getro",
+   "posted": "",
+   "level_hint": "unlevelled",
+   "remote": false,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "workday:nvidia:JR2029198",
+   "min_years": 5,
+   "years_text": "ers, both on-premises and cloud based.  5+ years of proven experience with cluster manage",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "python",
+    "linux",
+    "bash",
+    "c++",
+    "c",
+    "docker",
+    "kubernetes"
+   ],
+   "skills_has": [
+    "python",
+    "linux",
+    "bash"
+   ],
+   "skills_learning": [
+    "c++"
+   ],
+   "skills_missing": [
+    "c",
+    "docker",
+    "kubernetes"
+   ],
+   "requirements": "Want to be part of a team that's revolutionizing the field of AI with data center scale solutions? We are looking for a hardworking Solution Architect with experience in designing, building, and maintaining large scale HPC and AI hybrid computing solutions to join our team at NVIDIA. As Solution Architects on the NVIDIA Partner Network team›, we are actively helping NVIDIA AI Factory solutions bring the benefits of large scale AI to customers through our partners. We work closely with customers and partners to address unsolved problems in the industry and help to deploy and operationalize AI solutions at scale. | What you'll be doing: | Our day-to-day work involves guiding partners in their adoption of end-to-end Agentic AI solutions, using NVIDIA's compute, networking, and software stacks. Don't think this is a high-level slideshow job - we are the voice of experience, using cloud nati",
+   "student_rule": "",
+   "company": "NVIDIA",
+   "title": "Solutions Architect, NPN",
+   "via": "",
+   "location": "Canada, Remote; Canada, Toronto",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Remote/Solutions-Architect--NPN_JR2029198",
+   "ats": "workday",
+   "posted": "Posted 27 Days Ago",
+   "level_hint": "unlevelled",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "C",
+   "tier": "1",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "workday:nvidia:JR2030447",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "Currently pursuing a Bachelor’s, Master’s, or PhD in Computer Science, Computer Engineering, Software Engineering, or a related field",
+   "desc_read": true,
+   "stack": [
+    "python",
+    "linux",
+    "c++",
+    "c",
+    "go",
+    "rust",
+    "aws",
+    "gcp",
+    "azure",
+    "docker",
+    "kubernetes",
+    "ci/cd",
+    "pytorch",
+    "cuda",
+    "llm",
+    "distributed systems",
+    "compilers"
+   ],
+   "skills_has": [
+    "python",
+    "linux"
+   ],
+   "skills_learning": [
+    "c++"
+   ],
+   "skills_missing": [
+    "c",
+    "go",
+    "rust",
+    "aws",
+    "gcp",
+    "azure",
+    "docker",
+    "kubernetes",
+    "ci/cd",
+    "pytorch",
+    "cuda",
+    "llm",
+    "distributed systems",
+    "compilers"
+   ],
+   "requirements": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. | We’re looking for motivated interns to help build AI inference systems that serve large-scale models with exceptional efficiency. You’ll learn from and collaborate with engineers across inference, com",
+   "student_rule": "enrolled",
+   "company": "NVIDIA",
+   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
+   "via": "",
+   "location": "Canada, Toronto; Canada, Remote",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+   "ats": "workday",
+   "posted": "Posted 20 Days Ago",
+   "level_hint": "intern",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "C",
+   "tier": "1",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "workday:nvidia:JR2028999-1",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "python",
+    "c++",
+    "compilers"
+   ],
+   "skills_has": [
+    "python"
+   ],
+   "skills_learning": [
+    "c++"
+   ],
+   "skills_missing": [
+    "compilers"
+   ],
+   "requirements": "We are now looking for a Deep Learning Software Intern! | Our work at NVIDIA is dedicated towards a computing model focused on visual and AI computing. For two decades, NVIDIA has pioneered visual computing, the art and science of computer graphics, with our invention of the GPU. The GPU has also shown to be spectacularly effective at solving some of the most complex problems in computer science. Today, NVIDIA’s GPU simulates human intelligence, running deep learning algorithms and acting as the brain of computers, robots and self-driving cars that can perceive and understand the world. We are looking to grow our company and teams with the smartest people in the world and there has never been a more exciting time to join our team! | What you’ll be doing: | Communicate with our product teams and profile ML/DL workloads to acquire an in-depth understanding of the problems (e.g., slow ker",
+   "student_rule": "",
+   "company": "NVIDIA",
+   "title": "Deep Learning Software Engineering Intern - Summer 2027",
+   "via": "",
+   "location": "Canada, Toronto; Canada, Remote",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+   "ats": "workday",
+   "posted": "Posted 21 Days Ago",
+   "level_hint": "intern",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "C",
+   "tier": "1",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "workable:nuvei:1342A58BCD",
    "min_years": null,
    "years_text": "",
    "grad_text": "",
@@ -40,13 +610,13 @@
    "skills_missing": [],
    "requirements": "",
    "student_rule": "",
-   "company": "Unity",
-   "title": "Développeur(se) de logiciels | Software Developer",
+   "company": "Nuvei",
+   "title": "Oracle Cloud Technical Architect",
    "via": "",
-   "location": "Montreal, Canada; Remote, British Columbia, Canada; Remote, Quebec, Canada; Remote, Ontario, Canada; Remote, Alberta, Canada",
-   "url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Montreal-Canada/Dveloppeur-se--de-logiciels---Software-Developer_JOBREQ-2616392-1",
-   "ats": "workday",
-   "posted": "Posted Yesterday",
+   "location": "Canada (remote)",
+   "url": "https://apply.workable.com/j/1342A58BCD",
+   "ats": "workable",
+   "posted": "2026-09-25",
    "level_hint": "unlevelled",
    "remote": true,
    "contract": false,
@@ -55,28 +625,58 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "greenhouse:samsara:8236004",
-   "min_years": 2,
-   "years_text": "Minimum requirements for the role:      2-4+ years of experience in a senior Custome",
+   "id": "workable:nuvei:76343BDD45",
+   "min_years": null,
+   "years_text": "",
    "grad_text": "",
-   "desc_read": true,
+   "desc_read": false,
    "stack": [],
    "skills_has": [],
    "skills_learning": [],
    "skills_missing": [],
-   "requirements": "Minimum requirements for the role: | 2-4+ years of experience in a senior Customer Success, account management, or strategic consulting role. Mid-Market SaaS experience preferred | English and French fluency | This is a demanding position with high internal visibility, that requires strong priority management and high emotional intelligence | Experience supporting or working with technical products | Excellent consultative skills with experience in end-to-end system implementations | Proven track record of building trust and communicating effectively with a wide variety of stakeholders: executives, Product and Engineering leadership, day-to-day users of our software | Diplomacy, tact, and poise under pressure when working through customer issues | Bachelor’s degree from a 4-year institution | An ideal candidate also has: | Has strong bias for action, the ability to think big,",
+   "requirements": "",
    "student_rule": "",
-   "company": "Samsara",
-   "title": "Implementation Consultant",
+   "company": "Nuvei",
+   "title": "Oracle Cloud Developer",
    "via": "",
-   "location": "Remote - Calgary; Remote - Canada; Remote - Edmonton; Remote - Montreal; Remote - Toronto; Remote - Vancouver",
-   "url": "https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004",
-   "ats": "greenhouse",
-   "posted": "2026-12-21",
+   "location": "Canada (remote)",
+   "url": "https://apply.workable.com/j/76343BDD45",
+   "ats": "workable",
+   "posted": "2026-09-25",
    "level_hint": "unlevelled",
    "remote": true,
    "contract": false,
-   "pathway_hint": "C",
+   "pathway_hint": "E",
+   "tier": "3",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "getro:www1.communitech.ca:103753058",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "python"
+   ],
+   "skills_has": [
+    "python"
+   ],
+   "skills_learning": [],
+   "skills_missing": [],
+   "requirements": "Research Data Analysis Geometry Computer Vision Simulations Prototyping Python (Programming Language) MATLAB",
+   "student_rule": "",
+   "company": "Northern Digital",
+   "title": "Research Scientist (Contract)",
+   "via": "Communitech Work In Tech board",
+   "location": "Waterloo, ON, Canada",
+   "url": "https://careers.ndigital.com/job/Waterloo-Research-Scientist-%28Contract%29-ON-N2V-1C5/609169717/",
+   "ats": "getro",
+   "posted": "",
+   "level_hint": "unlevelled",
+   "remote": false,
+   "contract": true,
+   "pathway_hint": "A",
    "tier": "2",
    "first_seen": "2026-12-22"
   },
@@ -111,6 +711,78 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "ashby:jane:d98f6616-797c-4b72-a141-360c4f48f54a",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "go"
+   ],
+   "skills_has": [],
+   "skills_learning": [],
+   "skills_missing": [
+    "go"
+   ],
+   "requirements": "You have around five or more years of experience building software, and you're comfortable working at a senior level with a lot of autonomy. | - You've built with AI agents and understand what's happening under the hood, from the architecture and the data to how the pieces fit together. | - You know prompt engineering and evals well, and you have good instincts for when an agent is the right tool and when a simpler workflow will do. | - You bring real product judgment and like to understand why something should be built before you build it. | - You're happy to start before the path is fully clear, ship something real, and keep improving it once people are using it. | - You enjoy talking with the people you build for, asking good questions, and turning what you hear into the right solution. | - You're a candid thought partner who shares your view openly and can turn down a request with re",
+   "student_rule": "",
+   "company": "Jane App",
+   "title": "AI Tooling Engineer",
+   "via": "",
+   "location": "Canada",
+   "url": "https://jobs.ashbyhq.com/jane/d98f6616-797c-4b72-a141-360c4f48f54a",
+   "ats": "ashby",
+   "posted": "2026-12-22",
+   "level_hint": "unlevelled",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "E",
+   "tier": "3",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "workday:intel:JR0287933",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "This opportunity is designed for a graduate student who can apply deeper technical expertise to an ambiguous engineering or research problem, evaluate alternatives, and deliver a well",
+   "desc_read": true,
+   "stack": [
+    "hugging face",
+    "c++",
+    "c",
+    "pytorch",
+    "cuda",
+    "compilers"
+   ],
+   "skills_has": [
+    "hugging face"
+   ],
+   "skills_learning": [
+    "c++"
+   ],
+   "skills_missing": [
+    "c",
+    "pytorch",
+    "cuda",
+    "compilers"
+   ],
+   "requirements": "Qualifications: | Minimum Qualifications | • Currently pursuing a Master's or PhD degree in Computer Science, Computer Engineering, Electrical Engineering, Applied Mathematics, or a related technical discipline. | • Graduate-level coursework, research, or project experience in compilers, programming languages, computer architecture, parallel computing, systems software, or a closely related area. | • Experience programming in C or C++ and working with complex software systems. | • Experience designing experiments, analyzing technical results, and communicating conclusions. | Preferred Qualifications | • Familiarity with LLVM, MLIR, Clang, Flang, SYCL/DPC++, Triton, OpenMP, CUDA, or another compiler or parallel-programming ecosystem. | • Hands-on experience with LLVM or related compiler infrastructure, including front-end development, intermediate representations, optimization passes, cod",
+   "student_rule": "enrolled",
+   "company": "Intel",
+   "title": "Compiler Engineering Graduate Intern",
+   "via": "",
+   "location": "Canada, Toronto",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
+   "ats": "workday",
+   "posted": "Posted 30+ Days Ago",
+   "level_hint": "intern",
+   "remote": false,
+   "contract": false,
+   "pathway_hint": "C",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "getro:jobs.techstars.com:98503084",
    "min_years": null,
    "years_text": "",
@@ -137,73 +809,28 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "workday:gevernova:R5051379-2",
+   "id": "getro:www1.communitech.ca:103766926",
    "min_years": null,
    "years_text": "",
    "grad_text": "",
    "desc_read": true,
-   "stack": [
-    "python",
-    "java",
-    "typescript",
-    "javascript",
-    "api",
-    "c#",
-    "docker",
-    "embedded"
-   ],
-   "skills_has": [
-    "python",
-    "java",
-    "typescript",
-    "javascript",
-    "api"
-   ],
-   "skills_learning": [],
-   "skills_missing": [
-    "c#",
-    "docker",
-    "embedded"
-   ],
-   "requirements": "requirements. | Ensure cross-functional alignment, acting as the authority between firmware, UI/UX, and power systems teams, enabling coherent system design and tight integration between engineering workflows and device behavior. | Collaborate with cybersecurity, systems, and hardware architects to deliver secure, compliant solutions for critical infrastructure, incorporating secure development lifecycle (SDLC) and DevSecOps practices. | Drive reuse of software components across product lines, fostering platform consistency, reducing duplication, and accelerating development. | Oversee development and lifecycle management of configuration and commissioning tools for protection and control devices, ensuring seamless integration with SCADA/DMS/EMS and other utility systems. | Conduct software and architecture reviews, ensure compliance with industry standards (IEC 61850, IEC 61968/70, CIM,",
-   "student_rule": "",
-   "company": "GE Vernova",
-   "title": "Software Consulting Engineer – T&D Configuration Systems and software solutions",
-   "via": "",
-   "location": "Remote; Markham; Zamudio; Rochester; Montpellier; Stafford",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Remote/Software-Consulting-Engineer---T-D-Configuration-Systems-and-software-solutions_R5051379-2",
-   "ats": "workday",
-   "posted": "Posted 18 Days Ago",
-   "level_hint": "unlevelled",
-   "remote": true,
-   "contract": false,
-   "pathway_hint": "C",
-   "tier": "2",
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "workday:entrust:R004541",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": false,
    "stack": [],
    "skills_has": [],
    "skills_learning": [],
    "skills_missing": [],
-   "requirements": "",
+   "requirements": "Artificial Intelligence Software as a Service (SaaS) Technical Services Presales Customer Relationship Management Business Analysis Public Speaking Emotional Intelligence",
    "student_rule": "",
-   "company": "Entrust",
-   "title": "Software Developer II - Delphi",
-   "via": "",
-   "location": "Canada - Ontario Field; Canada - Nova Scotia Field; Canada - Alberta Field; Canada - Newfoundland Field; Canada - Saskatchewan Field; Canada - New Brunswick Field; Canada - Quebec Field; United States - Field; Canada - British Columbia Field; Canada - Manitoba Field; United States - Minnesota Field",
-   "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/Canada---Ontario-Field/Software-Developer-II---Delphi_R004541",
-   "ats": "workday",
-   "posted": "Posted 5 Days Ago",
-   "level_hint": "mid",
+   "company": "Docebo",
+   "title": "Solutions Consultant",
+   "via": "Communitech Work In Tech board",
+   "location": "Toronto, ON, Canada",
+   "url": "https://jobs.ashbyhq.com/docebo/01573a96-e74f-4c76-9c3e-b06f8baf0a06",
+   "ats": "getro",
+   "posted": "",
+   "level_hint": "unlevelled",
    "remote": false,
    "contract": false,
-   "pathway_hint": "C",
+   "pathway_hint": "A",
    "tier": "2",
    "first_seen": "2026-12-22"
   },
@@ -234,7 +861,7 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "rmk:careers.deloitte.ca:136462",
+   "id": "rmk:careers.deloitte.ca:135645",
    "min_years": null,
    "years_text": "",
    "grad_text": "",
@@ -246,10 +873,36 @@
    "requirements": "",
    "student_rule": "",
    "company": "Deloitte Canada",
-   "title": "ServiceNow Functional/Technical Consultant - Operate",
+   "title": "Solution Architect (Azure), Deloitte Global Technology",
+   "via": "",
+   "location": "Toronto, ON, ON, CAN, M5C 3G7 (remote); Toronto, ON (remote); Ottawa, ON (remote); Halifax, NS (remote); Calgary, AB (remote)",
+   "url": "https://careers.deloitte.ca/job/Solution-Architect-%28Azure%29%2C-Deloitte-Global-Technology/135645-en_US",
+   "ats": "rmk",
+   "posted": "",
+   "level_hint": "unlevelled",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "E",
+   "tier": "3",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "rmk:careers.deloitte.ca:136379",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": false,
+   "stack": [],
+   "skills_has": [],
+   "skills_learning": [],
+   "skills_missing": [],
+   "requirements": "",
+   "student_rule": "",
+   "company": "Deloitte Canada",
+   "title": "Software Developer",
    "via": "",
    "location": "Toronto, ON, ON, CAN, M5C 3G7; Toronto, ON",
-   "url": "https://careers.deloitte.ca/job/ServiceNow-FunctionalTechnical-Consultant-Operate/136462-en_US",
+   "url": "https://careers.deloitte.ca/job/Software-Developer/136379-en_US",
    "ats": "rmk",
    "posted": "",
    "level_hint": "unlevelled",
@@ -286,32 +939,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "rmk:careers.deloitte.ca:136208",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": false,
-   "stack": [],
-   "skills_has": [],
-   "skills_learning": [],
-   "skills_missing": [],
-   "requirements": "",
-   "student_rule": "",
-   "company": "Deloitte Canada",
-   "title": "SAP S/4HANA Public Cloud Solution Architect",
-   "via": "",
-   "location": "Ottawa, ON, ON, CAN, K1P 5T8; Burlington, ON; Calgary, AB; Edmonton, AB; Fredericton, NB; Halifax, NS; Kitchener, ON; Ottawa, ON; Regina, SK; Saint John, NB; Saskatoon, SK; St. John's, NL; Toronto, ON; Vancouver, BC; Victoria, BC; Winnipeg, MB",
-   "url": "https://careers.deloitte.ca/job/SAP-S4HANA-Public-Cloud-Solution-Architect/136208-en_US",
-   "ats": "rmk",
-   "posted": "",
-   "level_hint": "unlevelled",
-   "remote": false,
-   "contract": false,
-   "pathway_hint": "E",
-   "tier": "3",
-   "first_seen": "2026-12-22"
-  },
-  {
    "id": "rmk:careers.deloitte.ca:133913",
    "min_years": null,
    "years_text": "",
@@ -328,6 +955,32 @@
    "via": "",
    "location": "Ottawa, ON, ON, CAN, K1P 5T8; Toronto, ON; Montreal, QC; Ottawa, ON",
    "url": "https://careers.deloitte.ca/job/Salesforce-Consultant%2C-GoC-focus/133913-en_US",
+   "ats": "rmk",
+   "posted": "",
+   "level_hint": "unlevelled",
+   "remote": false,
+   "contract": false,
+   "pathway_hint": "E",
+   "tier": "3",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "rmk:careers.deloitte.ca:135922",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": false,
+   "stack": [],
+   "skills_has": [],
+   "skills_learning": [],
+   "skills_missing": [],
+   "requirements": "",
+   "student_rule": "",
+   "company": "Deloitte Canada",
+   "title": "Production Support Analyst (GRC) - Operate",
+   "via": "",
+   "location": "Toronto, ON, ON, CAN, M5C 3G7; Toronto, ON",
+   "url": "https://careers.deloitte.ca/job/Production-Support-Analyst-%28GRC%29-Operate/135922-en_US",
    "ats": "rmk",
    "posted": "",
    "level_hint": "unlevelled",
@@ -416,84 +1069,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "rmk:careers.deloitte.ca:136429",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": false,
-   "stack": [],
-   "skills_has": [],
-   "skills_learning": [],
-   "skills_missing": [],
-   "requirements": "",
-   "student_rule": "",
-   "company": "Deloitte Canada",
-   "title": "Dayforce Solution Architect",
-   "via": "",
-   "location": "Brossard, QC; Burlington, ON; Calgary, AB; Edmonton, AB; Fredericton, NB; Halifax, NS; Kitchener, ON; Laval, QC; Montreal, QC; Ottawa, ON; Quebec City, QC; Regina, SK; Saint John, NB; Saskatoon, SK; St. John's, NL; Toronto, ON; Vancouver, BC; Victoria, BC; Winnipeg, MB; Moncton, NB",
-   "url": "https://careers.deloitte.ca/job/Dayforce-Solution-Architect/136429-en_US",
-   "ats": "rmk",
-   "posted": "",
-   "level_hint": "unlevelled",
-   "remote": false,
-   "contract": false,
-   "pathway_hint": "E",
-   "tier": "3",
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "rmk:careers.deloitte.ca:135657",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": false,
-   "stack": [],
-   "skills_has": [],
-   "skills_learning": [],
-   "skills_missing": [],
-   "requirements": "",
-   "student_rule": "",
-   "company": "Deloitte Canada",
-   "title": "Curam Solution Architect",
-   "via": "",
-   "location": "Ottawa, ON, ON, CAN, K1P 5T8; Brossard, QC; Burlington, ON; Calgary, AB; Edmonton, AB; Fredericton, NB; Halifax, NS; Kitchener, ON; Laval, QC; Montreal, QC; Ottawa, ON; Quebec City, QC; Regina, SK; Saint John, NB; Saskatoon, SK; St. John's, NL; Toronto, ON; Vancouver, BC; Victoria, BC; Winnipeg, MB;",
-   "url": "https://careers.deloitte.ca/job/Curam-Solution-Architect/135657-en_US",
-   "ats": "rmk",
-   "posted": "",
-   "level_hint": "unlevelled",
-   "remote": false,
-   "contract": false,
-   "pathway_hint": "E",
-   "tier": "3",
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "rmk:careers.deloitte.ca:135641",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": false,
-   "stack": [],
-   "skills_has": [],
-   "skills_learning": [],
-   "skills_missing": [],
-   "requirements": "",
-   "student_rule": "",
-   "company": "Deloitte Canada",
-   "title": "Curam Developer",
-   "via": "",
-   "location": "Ottawa, ON, ON, CAN, K1P 5T8; Brossard, QC; Burlington, ON; Calgary, AB; Edmonton, AB; Fredericton, NB; Halifax, NS; Kitchener, ON; Laval, QC; Montreal, QC; Ottawa, ON; Quebec City, QC; Regina, SK; Saint John, NB; Saskatoon, SK; St. John's, NL; Toronto, ON; Vancouver, BC; Victoria, BC; Winnipeg, MB;",
-   "url": "https://careers.deloitte.ca/job/Curam-Developer/135641-en_US",
-   "ats": "rmk",
-   "posted": "",
-   "level_hint": "unlevelled",
-   "remote": false,
-   "contract": false,
-   "pathway_hint": "E",
-   "tier": "3",
-   "first_seen": "2026-12-22"
-  },
-  {
    "id": "rmk:careers.deloitte.ca:136415",
    "min_years": null,
    "years_text": "",
@@ -540,6 +1115,32 @@
    "posted": "",
    "level_hint": "unlevelled",
    "remote": true,
+   "contract": false,
+   "pathway_hint": "E",
+   "tier": "3",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "rmk:careers.deloitte.ca:130069",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": false,
+   "stack": [],
+   "skills_has": [],
+   "skills_learning": [],
+   "skills_missing": [],
+   "requirements": "",
+   "student_rule": "",
+   "company": "Deloitte Canada",
+   "title": "AI Research Engineer",
+   "via": "",
+   "location": "Toronto, ON, ON, CAN, M5C 3G7; Toronto, ON; Vancouver, BC; Ottawa, ON; Calgary, AB; Montreal, QC; Edmonton, AB; Halifax, NS; Kitchener, ON; Fredericton, NB; Winnipeg, MB; St. John's, NL; Saint John, NB; Burlington, ON; Moncton, NB; Quebec City, QC; Regina, SK; Victoria, BC; Saskatoon, SK; Laval, QC;",
+   "url": "https://careers.deloitte.ca/job/AI-Research-Engineer/130069-en_US",
+   "ats": "rmk",
+   "posted": "",
+   "level_hint": "unlevelled",
+   "remote": false,
    "contract": false,
    "pathway_hint": "E",
    "tier": "3",
@@ -669,6 +1270,62 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "workable:borrowell:E01BFED460",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": false,
+   "stack": [],
+   "skills_has": [],
+   "skills_learning": [],
+   "skills_missing": [],
+   "requirements": "",
+   "student_rule": "",
+   "company": "Borrowell",
+   "title": "Full Stack Developer",
+   "via": "",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://apply.workable.com/j/E01BFED460",
+   "ats": "workable",
+   "posted": "2026-05-08",
+   "level_hint": "unlevelled",
+   "remote": false,
+   "contract": false,
+   "pathway_hint": "E",
+   "tier": "3",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "getro:www1.communitech.ca:103799474",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "sql"
+   ],
+   "skills_has": [
+    "sql"
+   ],
+   "skills_learning": [],
+   "skills_missing": [],
+   "requirements": "Product Management Data Infrastructure Business Intelligence Development SQL (Programming Language) Data Governance Data Analysis",
+   "student_rule": "",
+   "company": "Benevity",
+   "title": "Product Owner, Data Platform & Analytics",
+   "via": "Communitech Work In Tech board",
+   "location": "Toronto, ON, Canada",
+   "url": "https://jobs.ashbyhq.com/benevity/87e70c98-f21f-4267-845e-169f07d442ea",
+   "ats": "getro",
+   "posted": "",
+   "level_hint": "unlevelled",
+   "remote": false,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "phenom:jobs.bell.ca/ca/en:433020",
    "min_years": null,
    "years_text": "",
@@ -739,6 +1396,111 @@
    "contract": false,
    "pathway_hint": "B",
    "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "getro:jobs.georgian.io:103763648",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "python",
+    "sql",
+    "aws"
+   ],
+   "skills_has": [
+    "python",
+    "sql"
+   ],
+   "skills_learning": [],
+   "skills_missing": [
+    "aws"
+   ],
+   "requirements": "Data Modeling Data Warehousing Dialectical Behavior Therapy snowflake Amazon Web Services Data Management SQL (Programming Language) Python (Programming Language) Extract Transform Load (ETL) Data Visualization Analytical Thinking Interpersonal Communications",
+   "student_rule": "",
+   "company": "Ashby",
+   "title": "Data Engineer",
+   "via": "Georgian portfolio",
+   "location": "United States; Canada; San Francisco, CA, USA; Toronto, ON, Canada; Remote; Vancouver, BC, Canada; Los Angeles, CA, USA; New York, NY, USA; Seattle, WA, USA; Austin, QC, Canada",
+   "url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+   "ats": "getro",
+   "posted": "",
+   "level_hint": "unlevelled",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "2",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "amazon:amazon:10635435",
+   "min_years": 3,
+   "years_text": "l to your happiness and success here. - 3+ years of non-internship professional software development experience - 2+ years of non-i",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "python",
+    "java",
+    "c++",
+    "aws",
+    "distributed systems"
+   ],
+   "skills_has": [
+    "python",
+    "java"
+   ],
+   "skills_learning": [
+    "c++"
+   ],
+   "skills_missing": [
+    "aws",
+    "distributed systems"
+   ],
+   "requirements": "you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. | The base salary range for this position is listed below. As a total compensation company, Amazon's package may include other elements such as sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon offers comprehensive benefits including health insurance (medical, dental, vision, prescription, basic life & AD&D insurance), Registered Retirement Savings Plan (RRSP), Deferred Profit Sharing Plan (DPSP), paid time off, and oth",
+   "student_rule": "",
+   "company": "Amazon (incl. Robotics)",
+   "title": "Software Development Engineer, Central Reliability and Response Engineering (CRRE)",
+   "via": "",
+   "location": "Toronto, Ontario, CAN; CA, ON, Toronto",
+   "url": "https://www.amazon.jobs/en/jobs/10635435/software-development-engineer-central-reliability-and-response-engineering-crre",
+   "ats": "amazon",
+   "posted": "December 22, 2026",
+   "level_hint": "unlevelled",
+   "remote": false,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "1",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "phenom:careers.aircanada.com/ca/en:40120",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "",
+   "desc_read": true,
+   "stack": [
+    "sql"
+   ],
+   "skills_has": [
+    "sql"
+   ],
+   "skills_learning": [],
+   "skills_missing": [],
+   "requirements": "Seeking a dependable analyst to support Air Canada’s Software Asset and Application Lifecycle Management operations. Key responsibilities include maintaining accurate application inventories and executing lifecycle workflows. Ideal for candidates with experience in IT operations or asset management and a strong attention to detail. microsoft excel sql microsoft intune software license compliance it service management compliance application inventory management software licensing data analysis application inventory itil iaitam application lifecycle management flexera microsoft power query it asset management servicenow software asset management software license reconciliation vulnerability tracking",
+   "student_rule": "",
+   "company": "Air Canada",
+   "title": "Modern Workplace and Platform Services Analyst - Software Asset and Application Lifecycle Management",
+   "via": "",
+   "location": "TORONTO, ONTARIO, CANADA; DORVAL, QUEBEC, CANADA",
+   "url": "https://careers.aircanada.com/ca/en/job/40120/Modern-Workplace-and-Platform-Services-Analyst-Software-Asset-and-Application-Lifecycle-Management",
+   "ats": "phenom",
+   "posted": "2026-12-21",
+   "level_hint": "unlevelled",
+   "remote": false,
+   "contract": false,
+   "pathway_hint": "E",
+   "tier": "3",
    "first_seen": "2026-12-22"
   },
   {
@@ -949,32 +1711,6 @@
    "first_seen": "2026-12-20"
   },
   {
-   "id": "rmk:careers.ey.com:1464067033",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": false,
-   "stack": [],
-   "skills_has": [],
-   "skills_learning": [],
-   "skills_missing": [],
-   "requirements": "",
-   "student_rule": "",
-   "company": "EY Canada",
-   "title": "Consultant - Technology Risk - Assurance 1",
-   "via": "",
-   "location": "Toronto, ON, CA, M5H 0B3; Toronto Consultant Technology Risk Assurance 1 ON M5H 0B3",
-   "url": "https://careers.ey.com/ey/job/Toronto-Consultant-Technology-Risk-Assurance-1-ON-M5H-0B3/1464067033/",
-   "ats": "rmk",
-   "posted": "",
-   "level_hint": "junior",
-   "remote": false,
-   "contract": false,
-   "pathway_hint": "E",
-   "tier": "3",
-   "first_seen": "2026-12-20"
-  },
-  {
    "id": "rmk:careers.ey.com:1464066733",
    "min_years": null,
    "years_text": "",
@@ -1121,32 +1857,6 @@
    "via": "",
    "location": "Toronto, ON, CA, M5H 0B3; Toronto AI and Data Data Architect (Databricks) ON M5H 0B3",
    "url": "https://careers.ey.com/ey/job/Toronto-AI-and-Data-Data-Architect-%28Databricks%29-ON-M5H-0B3/1212671301/",
-   "ats": "rmk",
-   "posted": "",
-   "level_hint": "unlevelled",
-   "remote": false,
-   "contract": false,
-   "pathway_hint": "E",
-   "tier": "3",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "id": "rmk:careers.deloitte.ca:135279",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": false,
-   "stack": [],
-   "skills_has": [],
-   "skills_learning": [],
-   "skills_missing": [],
-   "requirements": "",
-   "student_rule": "",
-   "company": "Deloitte Canada",
-   "title": "Salesforce Developer - Digital Customer : Future Opportunities",
-   "via": "",
-   "location": "Toronto, ON, ON, CAN, M5C 3G7; Fredericton, NB; Saint John, NB; Toronto, ON; Moncton, NB",
-   "url": "https://careers.deloitte.ca/job/Salesforce-Developer-Digital-Customer-Future-Opportunities/135279-en_US",
    "ats": "rmk",
    "posted": "",
    "level_hint": "unlevelled",
@@ -1680,32 +2390,6 @@
    "via": "",
    "location": "Mississauga, CA; Mississauga Data Scientist Data &amp; AI Strategy ON",
    "url": "https://careers.capgemini.com/job/Mississauga-Data-Scientist-Data-&amp;-AI-Strategy-ON/1465294933/",
-   "ats": "rmk",
-   "posted": "",
-   "level_hint": "unlevelled",
-   "remote": false,
-   "contract": false,
-   "pathway_hint": "E",
-   "tier": "3",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "id": "rmk:careers.capgemini.com:1464697533",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": false,
-   "stack": [],
-   "skills_has": [],
-   "skills_learning": [],
-   "skills_missing": [],
-   "requirements": "",
-   "student_rule": "",
-   "company": "Capgemini",
-   "title": "Data Analyst",
-   "via": "",
-   "location": "Toronto, CA; Toronto Data Analyst ON",
-   "url": "https://careers.capgemini.com/job/Toronto-Data-Analyst-ON/1464697533/",
    "ats": "rmk",
    "posted": "",
    "level_hint": "unlevelled",
@@ -2308,7 +2992,7 @@
    "location": "Remote, Canada; Remote, United States",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
    "ats": "greenhouse",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "level_hint": "unlevelled",
    "remote": true,
    "contract": false,
@@ -2988,53 +3672,9 @@
    "location": "Remote - Ontario, Canada",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/7131934",
    "ats": "greenhouse",
-   "posted": "2026-12-16",
+   "posted": "2026-12-22",
    "level_hint": "unlevelled",
    "remote": true,
-   "contract": false,
-   "pathway_hint": "A",
-   "tier": "2",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "greenhouse:pinterest:5132899",
-   "min_years": 2,
-   "years_text": "hecks)     What we’re looking for:      2+ years of industry backend development experience, building consumer",
-   "grad_text": "",
-   "desc_read": true,
-   "stack": [
-    "python",
-    "java",
-    "rest",
-    "api",
-    "c++",
-    "go",
-    "distributed systems"
-   ],
-   "skills_has": [
-    "python",
-    "java",
-    "rest",
-    "api"
-   ],
-   "skills_learning": [
-    "c++"
-   ],
-   "skills_missing": [
-    "go",
-    "distributed systems"
-   ],
-   "requirements": "required in order for big bets and smart risks to pay off, you’ll be invited to create and drive new initiatives, seeing them from inception through to technical design, implementation, and release. | What you’ll do: | Build out the backend for Pinner-facing features to power the future of inspiration on Pinterest | Contribute to and lead each step of the product development process, from ideation to implementation to release; from rapidly prototyping, running A/B tests, to architecting and building solutions that can scale to support millions of users | Partner with design, product, and backend teams to build end-to-end functionality | Put on your Pinner hat to suggest new product ideas and features | Employ automated testing to build features with a high degree of technical quality, taking responsibility for the components and features you develop | Grow as an engineer by working wi",
-   "student_rule": "",
-   "company": "Pinterest",
-   "title": "Software Engineer II, Backend",
-   "via": "",
-   "location": "Toronto, ON, CA",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=5132899",
-   "ats": "greenhouse",
-   "posted": "2026-12-18",
-   "level_hint": "mid",
-   "remote": false,
    "contract": false,
    "pathway_hint": "A",
    "tier": "2",
@@ -3366,88 +4006,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "getro:www1.communitech.ca:103024302",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": true,
-   "stack": [
-    "api",
-    "go",
-    "terraform"
-   ],
-   "skills_has": [
-    "api"
-   ],
-   "skills_learning": [],
-   "skills_missing": [
-    "go",
-    "terraform"
-   ],
-   "requirements": "Software Development API Development Problem Solving DevOps Automated Testing Framework Github Microservices Cloud Computing Terraform Infrastructure as Code (IaC) Amazon DynamoDB Go (Programming Language) Collaboration Interpersonal Communications",
-   "student_rule": "",
-   "company": "Arctic Wolf",
-   "title": "Software Developer - AI & Security Platform",
-   "via": "Communitech Work In Tech board",
-   "location": "Canada; Remote; Waterloo, ON, Canada",
-   "url": "https://arcticwolf.wd1.myworkdayjobs.com/External/job/Remote-Canada/Software-Developer---AI---Security-Platform_R26_1349",
-   "ats": "getro",
-   "posted": "",
-   "level_hint": "unlevelled",
-   "remote": true,
-   "contract": false,
-   "pathway_hint": "A",
-   "tier": "2",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "phenom:careers.aircanada.com/ca/en:40169",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": true,
-   "stack": [
-    "typescript",
-    "javascript",
-    "html",
-    "css",
-    "react",
-    "rest",
-    "api",
-    "aws",
-    "graphql"
-   ],
-   "skills_has": [
-    "typescript",
-    "javascript",
-    "html",
-    "css",
-    "react",
-    "rest",
-    "api"
-   ],
-   "skills_learning": [],
-   "skills_missing": [
-    "aws",
-    "graphql"
-   ],
-   "requirements": "Seeking a Front-end Developer to design, implement, and maintain innovative web and mobile applications for Air Canada. You will develop user interfaces using Angular and React, ensuring responsiveness and scalability. Ideal candidates have strong experience in web application development and a passion for agile, enterprise-scale solutions. angular typescript rxjs react ngrx store html css javascript agile rest apis graphql apis continuous integration continuous delivery continuous deployment unit testing integration testing webpack babel jasmine karma jest cypress fiddler postman wireshark paas cloud systems firebase aws mobile deployment pipelines security best practices",
-   "student_rule": "",
-   "company": "Air Canada",
-   "title": "Front-end Developer - Application Development - Customer",
-   "via": "",
-   "location": "DORVAL, QUEBEC, CANADA; TORONTO, ONTARIO, CANADA",
-   "url": "https://careers.aircanada.com/ca/en/job/40169/Front-end-Developer-Application-Development-Customer",
-   "ats": "phenom",
-   "posted": "2026-12-16",
-   "level_hint": "unlevelled",
-   "remote": false,
-   "contract": false,
-   "pathway_hint": "E",
-   "tier": "3",
-   "first_seen": "2026-12-17"
-  },
-  {
    "id": "getro:www1.communitech.ca:103111139",
    "min_years": null,
    "years_text": "",
@@ -3651,38 +4209,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "getro:www1.communitech.ca:102608998",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": true,
-   "stack": [
-    "aws",
-    "azure"
-   ],
-   "skills_has": [],
-   "skills_learning": [],
-   "skills_missing": [
-    "aws",
-    "azure"
-   ],
-   "requirements": "Cloud Testing Infrastructure Management Database Administration Microsoft Azure Amazon Web Services Windows Servers Active Directory Troubleshooting (Problem Solving) DevOps Performance Tuning",
-   "student_rule": "",
-   "company": "Joist",
-   "title": "EverPro - CloudOps Engineer",
-   "via": "Communitech Work In Tech board",
-   "location": "Canada; Remote",
-   "url": "https://evercommerce.wd1.myworkdayjobs.com/EverCommerce_Careers/job/Remote--US/EverPro---CloudOps-Engineer_R-106715",
-   "ats": "getro",
-   "posted": "",
-   "level_hint": "unlevelled",
-   "remote": true,
-   "contract": false,
-   "pathway_hint": "A",
-   "tier": "2",
-   "first_seen": "2026-12-16"
-  },
-  {
    "id": "greenhouse:dropbox:8457830",
    "min_years": 3,
    "years_text": "ion performance.      Requirements      3+ years or experience in SaaS outbound sa",
@@ -3710,32 +4236,6 @@
    "contract": false,
    "pathway_hint": "A",
    "tier": "2",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "rmk:careers.deloitte.ca:136168",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": false,
-   "stack": [],
-   "skills_has": [],
-   "skills_learning": [],
-   "skills_missing": [],
-   "requirements": "",
-   "student_rule": "",
-   "company": "Deloitte Canada",
-   "title": "SSDLC Agentic Developer, Deloitte Global Technology",
-   "via": "",
-   "location": "Toronto, ON, ON, CAN, M5C 3G7 (remote); Burlington, ON (remote); Calgary, AB (remote); Edmonton, AB (remote); Fredericton, NB (remote); Halifax, NS (remote); Kitchener, ON (remote); Ottawa, ON (remote); Regina, SK (remote); Saint John, NB (remote); St. John's, NL (remote); Toronto, ON (remote); Vict",
-   "url": "https://careers.deloitte.ca/job/SSDLC-Agentic-Developer%2C-Deloitte-Global-Technology/136168-en_US",
-   "ats": "rmk",
-   "posted": "",
-   "level_hint": "unlevelled",
-   "remote": true,
-   "contract": false,
-   "pathway_hint": "E",
-   "tier": "3",
    "first_seen": "2026-12-16"
   },
   {
@@ -3975,38 +4475,6 @@
    "remote": true,
    "contract": false,
    "pathway_hint": "B",
-   "tier": "2",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "getro:techjobs.marsdd.com:100985017",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": true,
-   "stack": [
-    "sql",
-    "api"
-   ],
-   "skills_has": [
-    "sql",
-    "api"
-   ],
-   "skills_learning": [],
-   "skills_missing": [],
-   "requirements": "Data Engineering Systems Integration Marketing Management Data Pipeline Extract Transform Load (ETL) API Management SQL (Programming Language) Data Governance",
-   "student_rule": "",
-   "company": "Obsidi",
-   "title": "Martech Platform Engineer",
-   "via": "MaRS tech jobs board",
-   "location": "Toronto, ON, Canada",
-   "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Martech-Platform-Engineer---12--Months-Contract_JR160816",
-   "ats": "getro",
-   "posted": "",
-   "level_hint": "unlevelled",
-   "remote": false,
-   "contract": false,
-   "pathway_hint": "A",
    "tier": "2",
    "first_seen": "2026-12-15"
   },
@@ -5385,7 +5853,7 @@
    "location": "Markham, Ontario, Canada",
    "url": "https://careers.qualcomm.com/careers/job/446720885431",
    "ats": "pcsx",
-   "posted": "2026-09-17",
+   "posted": "2026-12-22",
    "level_hint": "unlevelled",
    "remote": false,
    "contract": false,
@@ -5663,7 +6131,7 @@
    "location": "Toronto",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8464409",
    "ats": "greenhouse",
-   "posted": "2026-12-18",
+   "posted": "2026-12-22",
    "level_hint": "unlevelled",
    "remote": false,
    "contract": false,
@@ -5707,7 +6175,7 @@
    "location": "British Columbia; Ontario; United States",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8416855",
    "ats": "greenhouse",
-   "posted": "2026-12-18",
+   "posted": "2026-12-22",
    "level_hint": "unlevelled",
    "remote": false,
    "contract": false,
@@ -7528,7 +7996,7 @@
    "location": "Remote, Canada",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
    "ats": "greenhouse",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "level_hint": "unlevelled",
    "remote": true,
    "contract": false,
@@ -8788,20 +9256,22 @@
     "python",
     "linux",
     "bash",
+    "rest",
     "kubernetes",
     "embedded"
    ],
    "skills_has": [
     "python",
     "linux",
-    "bash"
+    "bash",
+    "rest"
    ],
    "skills_learning": [],
    "skills_missing": [
     "kubernetes",
     "embedded"
    ],
-   "requirements": "REQUIREMENTS | - Experience administering and troubleshooting production Linux servers. | - Strong server fundamentals, with depth in areas such as GPUs, PCIe, firmware, memory, storage, or host networking. | - Experience with hardware diagnostics and out-of-band management tools such as BMC, Redfish, or IPMI. | - Ability to automate operational workflows using Python, Bash, or similar tools. | - Experience driving vendor investigations, evaluating diagnoses, and verifying repairs. | - Sound operational judgment and clear communication across technical teams and external partners. | BENEFITS | - Competitive salary and meaningful equity | - Private medical insurance for you and your dependents | - Enhanced maternity, paternity, and shared parental leave | Apply now to embark on a rewarding journey in shaping the future of AI! If you are a motivated individual with a passion for machine le",
+   "requirements": "REQUIREMENTS | - Experience administering and troubleshooting production Linux servers. | - Strong server fundamentals, with depth in areas such as GPUs, PCIe, firmware, memory, storage, or host networking. | - Experience with hardware diagnostics and out-of-band management tools such as BMC, Redfish, or IPMI. | - Ability to automate operational workflows using Python, Bash, or similar tools. | - Experience driving vendor investigations, evaluating diagnoses, and verifying repairs. | - Sound operational judgment and clear communication across technical teams and external partners. | BENEFITS | - Healthcare coverage for you and your dependents, including no-cost options and mental health support | - Fully paid parental leave and family planning benefits | - Life and disability insurance | - Retirement savings plan | - Paid time off to rest and recharge | - Team offsites twice a year | - L",
    "student_rule": "",
    "company": "Baseten",
    "title": "Systems Engineer - Fleet Infrastructure",
@@ -8816,45 +9286,6 @@
    "pathway_hint": "D",
    "tier": "2",
    "first_seen": "2026-12-05"
-  },
-  {
-   "id": "phenom:jobs-ca.pwc.com/ca/en:776416WD",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": true,
-   "stack": [
-    "python",
-    "sql",
-    "react",
-    "spark",
-    "llm"
-   ],
-   "skills_has": [
-    "python",
-    "sql",
-    "react"
-   ],
-   "skills_learning": [],
-   "skills_missing": [
-    "spark",
-    "llm"
-   ],
-   "requirements": "We are looking for an Analytics Developer to drive data-driven decision making through the development and enhancement of dashboards and reporting tools. Collaborate with stakeholders across Finance, Sales & Marketing, and Human Capital to deliver actionable insights. Ideal for candidates with strong Power BI, SQL, and Python skills, and experience in data engineering. power bi sql python databricks data modeling data ingestion data integration etl sparksql pyspark dashboard development report automation devops data architecture data governance metadata management data quality dax kpi definition data storytelling management reporting stakeholder management ai coding assistants genai/llm tools ms fabric spark declarative pipelines react",
-   "student_rule": "",
-   "company": "PwC Canada",
-   "title": "Analytics Developer",
-   "via": "",
-   "location": "Toronto; Toronto, Ontario, Canada",
-   "url": "https://jobs-ca.pwc.com/ca/en/job/776416WD/Analytics-Developer",
-   "ats": "phenom",
-   "posted": "2026-12-03",
-   "level_hint": "unlevelled",
-   "remote": false,
-   "contract": false,
-   "pathway_hint": "E",
-   "tier": "3",
-   "first_seen": "2026-12-04"
   },
   {
    "id": "hn:hn:50753328",
@@ -10098,47 +10529,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "phenom:jobs-ca.pwc.com/ca/en:773574WD",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": true,
-   "stack": [
-    "python",
-    "sql",
-    "azure",
-    "ci/cd",
-    "spark",
-    "llm"
-   ],
-   "skills_has": [
-    "python",
-    "sql"
-   ],
-   "skills_learning": [],
-   "skills_missing": [
-    "azure",
-    "ci/cd",
-    "spark",
-    "llm"
-   ],
-   "requirements": "Seeking a Databricks Data Engineer to deliver data engineering solutions and support dashboard and reporting tools. Key responsibilities include managing data ingestion, integration, and platform operations. Ideal for candidates with enterprise data engineering experience and advanced SQL skills. data transformation pyspark genai/llm technologies bi tools data pipeline development devops schema design lakehouse sparksql data modeling sql data architecture python dashboard development data mesh data governance stakeholder management data integration data quality spark declarative pipelines databricks warehouse azure cloud platform data ingestion spark sql spark ms fabric cloud-native infrastructure ci/cd etl patterns",
-   "student_rule": "",
-   "company": "PwC Canada",
-   "title": "Databricks Data Engineer",
-   "via": "",
-   "location": "Toronto; Toronto, Ontario, Canada",
-   "url": "https://jobs-ca.pwc.com/ca/en/job/773574WD/Databricks-Data-Engineer",
-   "ats": "phenom",
-   "posted": "2026-12-01",
-   "level_hint": "unlevelled",
-   "remote": false,
-   "contract": false,
-   "pathway_hint": "E",
-   "tier": "3",
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "amazon:amazon:10543831",
    "min_years": 3,
    "years_text": "ckSight, Sagemaker, RedShift and IoT. - 3+ years of non-internship professional software development experience - 2+ years of non-i",
@@ -10679,7 +11069,7 @@
    "location": "Ontario",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8406857",
    "ats": "greenhouse",
-   "posted": "2026-12-18",
+   "posted": "2026-12-22",
    "level_hint": "mid",
    "remote": false,
    "contract": false,
@@ -11857,108 +12247,6 @@
    "posted": "2026-10-21",
    "level_hint": "unlevelled",
    "remote": false,
-   "contract": false,
-   "pathway_hint": "A",
-   "tier": "2",
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "ashby:sentry:889f98a2-07dd-4e7c-9682-3f137c57dc88",
-   "min_years": 4,
-   "years_text": "nical ecosystem.     QUALIFICATIONS   - 4+ years of experience in technical suppor",
-   "grad_text": "",
-   "desc_read": true,
-   "stack": [
-    "python",
-    "java",
-    "javascript",
-    "react",
-    "api",
-    "go",
-    "ruby",
-    "ci/cd",
-    "llm",
-    "distributed systems"
-   ],
-   "skills_has": [
-    "python",
-    "java",
-    "javascript",
-    "react",
-    "api"
-   ],
-   "skills_learning": [],
-   "skills_missing": [
-    "go",
-    "ruby",
-    "ci/cd",
-    "llm",
-    "distributed systems"
-   ],
-   "requirements": "required. | IN THIS ROLE YOU WILL | Master the Sentry Ecosystem & Support Elite Developers | - Deep-Dive Debugging: Perform root-cause analysis on complex issues and distributed tracing gaps across polyglot environments. | - Support the Great Minds: Act as a strategic consultant for senior engineers at our largest enterprise customers, solving high-stakes architectural challenges that push the boundaries of observability. | - Troubleshoot SDK Implementations: Go deep into the source code of Sentry’s SDKs to help developers instrument complex frameworks and custom environments. | - Engineering Feedback Loop: Serve as the bridge between the world's best developers and our product teams, using data from your systems to prioritize high-impact platform fixes. | Engineer Agentic Operations (The Scaling Engine) | - Deterministic Support Paths: Engineer the logic that powers our support agents,",
-   "student_rule": "",
-   "company": "Sentry",
-   "title": "Technical Support Engineer",
-   "via": "",
-   "location": "Toronto, Ontario, Canada (remote)",
-   "url": "https://jobs.ashbyhq.com/sentry/889f98a2-07dd-4e7c-9682-3f137c57dc88",
-   "ats": "ashby",
-   "posted": "2026-06-10",
-   "level_hint": "unlevelled",
-   "remote": true,
-   "contract": false,
-   "pathway_hint": "A",
-   "tier": "2",
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "ashby:sentry:26d9789b-7546-4091-83de-c7f3410f616a",
-   "min_years": 1,
-   "years_text": "ent life cycle!      QUALIFICATIONS   - 4+ years of experience, with some mixture",
-   "grad_text": "",
-   "desc_read": true,
-   "stack": [
-    "python",
-    "java",
-    "javascript",
-    "react",
-    "node.js",
-    "rest",
-    "c#",
-    "go",
-    "ruby",
-    "php",
-    "android",
-    "ios"
-   ],
-   "skills_has": [
-    "python",
-    "java",
-    "javascript",
-    "react",
-    "node.js",
-    "rest"
-   ],
-   "skills_learning": [],
-   "skills_missing": [
-    "c#",
-    "go",
-    "ruby",
-    "php",
-    "android",
-    "ios"
-   ],
-   "requirements": "QUALIFICATIONS | - 4+ years of experience, with some mixture being Software Engineering and Solutions Engineering/Implementation and at least 1+ year being a FDE | - Hands-on experience working with programming languages and frameworks including JavaScript, Python, Node.js, Java, PHP, .NET, Ruby, React, React Native, Mobile Native (iOS and/or Android), etc | - Excellent communication and presentation skills, with credibility in front of engineers and engineering leaders | - Problem solver, knowledgable, and can-doer | - Bonus: experience with observability, APM, or error monitoring tools, including migrating customers from another vendor, or helping build a forward deployed or customer engineering function | The total compensation range (or hourly wage range, if applicable) that Sentry reasonably expects to pay for this position is $210,000 to $250,000 CAD. A successful candidate’s act",
-   "student_rule": "",
-   "company": "Sentry",
-   "title": "Forward Deployed Engineer",
-   "via": "",
-   "location": "Toronto, Ontario, Canada (remote)",
-   "url": "https://jobs.ashbyhq.com/sentry/26d9789b-7546-4091-83de-c7f3410f616a",
-   "ats": "ashby",
-   "posted": "2026-11-19",
-   "level_hint": "unlevelled",
-   "remote": true,
    "contract": false,
    "pathway_hint": "A",
    "tier": "2",
@@ -15311,40 +15599,6 @@
    "first_seen": "2026-11-15"
   },
   {
-   "id": "getro:jobs.georgian.io:97898774",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": true,
-   "stack": [
-    "go",
-    "docker",
-    "kubernetes"
-   ],
-   "skills_has": [],
-   "skills_learning": [],
-   "skills_missing": [
-    "go",
-    "docker",
-    "kubernetes"
-   ],
-   "requirements": "Go (Programming Language) Artificial Intelligence Master of Laws Systems Design Devtools Executable Automation Docker Container Kubernetes",
-   "student_rule": "",
-   "company": "Chainguard",
-   "title": "Software Engineer, Sustaining Automation",
-   "via": "Georgian portfolio",
-   "location": "United States; Canada; Remote",
-   "url": "https://boards.greenhouse.io/chainguard/jobs/4723523006",
-   "ats": "getro",
-   "posted": "",
-   "level_hint": "unlevelled",
-   "remote": true,
-   "contract": false,
-   "pathway_hint": "A",
-   "tier": "2",
-   "first_seen": "2026-11-15"
-  },
-  {
    "id": "greenhouse:tailscale:4754059005",
    "min_years": null,
    "years_text": "",
@@ -15369,7 +15623,7 @@
    "location": "Remote (Canada)",
    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4754059005",
    "ats": "greenhouse",
-   "posted": "2026-12-16",
+   "posted": "2026-12-22",
    "level_hint": "unlevelled",
    "remote": true,
    "contract": false,
@@ -15444,12 +15698,13 @@
   },
   {
    "id": "ashby:baseten:bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0",
-   "min_years": null,
-   "years_text": "",
+   "min_years": 8,
+   "years_text": "ign through adoption.  REQUIREMENTS   - 8+ years of professional experience in a software engin",
    "grad_text": "",
    "desc_read": true,
    "stack": [
     "linux",
+    "rest",
     "api",
     "go",
     "kubernetes",
@@ -15458,6 +15713,7 @@
    ],
    "skills_has": [
     "linux",
+    "rest",
     "api"
    ],
    "skills_learning": [],
@@ -15467,7 +15723,7 @@
     "terraform",
     "distributed systems"
    ],
-   "requirements": "REQUIREMENTS | - Experience building and owning production infrastructure software or distributed systems. | - Strong programming skills in Go or another systems or backend language, with the ability to contribute to a Go codebase. | - Deep experience with Kubernetes infrastructure, including developing controllers or operators and understanding reconciliation, custom resources, and failure handling. | - Practical experience with infrastructure as code and GitOps tools such as Terraform and Flux or Argo CD. | - Strong Linux, networking, and debugging fundamentals, with sound judgment about reliability and the impact of production changes. | - Ability to turn ambiguous operational problems into maintainable software and communicate design tradeoffs clearly. | NICE TO HAVE | - Experience managing Kubernetes fleets across multiple clouds or GPU infrastructure providers. | - Contributions to",
+   "requirements": "REQUIREMENTS | - 8+ years of professional experience in a software engineering or equivalent role. | - Experience building and owning production infrastructure software or distributed systems. | - Strong programming skills in Go or another systems or backend language, with the ability to contribute to a Go codebase. | - Deep experience with Kubernetes infrastructure, including developing controllers or operators and understanding reconciliation, custom resources, and failure handling. | - Practical experience with infrastructure as code and GitOps tools such as Terraform and Flux or Argo CD. | - Strong Linux, networking, and debugging fundamentals, with sound judgment about reliability and the impact of production changes. | - Ability to turn ambiguous operational problems into maintainable software and communicate design tradeoffs clearly. | NICE TO HAVE | - Experience managing Kubernet",
    "student_rule": "",
    "company": "Baseten",
    "title": "Software Engineer - Cloud Platform",
@@ -16315,6 +16571,7 @@
    "desc_read": true,
    "stack": [
     "python",
+    "rest",
     "api",
     "docker",
     "kubernetes",
@@ -16322,6 +16579,7 @@
    ],
    "skills_has": [
     "python",
+    "rest",
     "api"
    ],
    "skills_learning": [],
@@ -16355,6 +16613,7 @@
    "stack": [
     "python",
     "node.js",
+    "rest",
     "go",
     "docker",
     "kubernetes",
@@ -16363,7 +16622,8 @@
    ],
    "skills_has": [
     "python",
-    "node.js"
+    "node.js",
+    "rest"
    ],
    "skills_learning": [],
    "skills_missing": [
@@ -16396,10 +16656,12 @@
    "grad_text": "",
    "desc_read": true,
    "stack": [
+    "rest",
     "api",
     "distributed systems"
    ],
    "skills_has": [
+    "rest",
     "api"
    ],
    "skills_learning": [],
@@ -16430,11 +16692,13 @@
    "desc_read": true,
    "stack": [
     "python",
+    "rest",
     "rust",
     "llm"
    ],
    "skills_has": [
-    "python"
+    "python",
+    "rest"
    ],
    "skills_learning": [],
    "skills_missing": [
@@ -16466,6 +16730,7 @@
    "stack": [
     "python",
     "transformers",
+    "rest",
     "c++",
     "ci/cd",
     "pytorch",
@@ -16473,7 +16738,8 @@
    ],
    "skills_has": [
     "python",
-    "transformers"
+    "transformers",
+    "rest"
    ],
    "skills_learning": [
     "c++"
@@ -16508,6 +16774,7 @@
    "stack": [
     "python",
     "node.js",
+    "rest",
     "go",
     "docker",
     "kubernetes",
@@ -16516,7 +16783,8 @@
    ],
    "skills_has": [
     "python",
-    "node.js"
+    "node.js",
+    "rest"
    ],
    "skills_learning": [],
    "skills_missing": [
@@ -16526,7 +16794,7 @@
     "llm",
     "distributed systems"
    ],
-   "requirements": "REQUIREMENTS | - Bachelor's degree or higher in Computer Science or related field | - Proficient coding abilities in one or more popular programming or scripting languages; Go proficiency is a plus | - Working knowledge of Kubernetes and containerization | - Basic understanding of machine learning concepts and model serving | - Familiarity with distributed systems concepts | - Experience with basic monitoring and logging tools | - Interest in ML/AI infrastructure and willingness to learn | - Strong collaboration and communication skills | BENEFITS | - Competitive salary and meaningful equity | - Private medical insurance for you and your dependents | - Enhanced maternity, paternity, and shared parental leave | Apply now to embark on a rewarding journey in shaping the future of AI! If you are a motivated individual with a passion for machine learning and a desire to be part of a collabora",
+   "requirements": "REQUIREMENTS | - Bachelor's degree or higher in Computer Science or related field | - Proficient coding abilities in one or more popular programming or scripting languages; Go proficiency is a plus | - Working knowledge of Kubernetes and containerization | - Basic understanding of machine learning concepts and model serving | - Familiarity with distributed systems concepts | - Experience with basic monitoring and logging tools | - Interest in ML/AI infrastructure and willingness to learn | - Strong collaboration and communication skills | BENEFITS | - Healthcare coverage for you and your dependents, including no-cost options and mental health support | - Fully paid parental leave and family planning benefits | - Life and disability insurance | - Retirement savings plan | - Paid time off to rest and recharge | - Team offsites twice a year | - Lunch and snacks in the office | - Competitive",
    "student_rule": "",
    "company": "Baseten",
    "title": "Software Engineer - Infrastructure",
@@ -16549,6 +16817,7 @@
    "grad_text": "",
    "desc_read": true,
    "stack": [
+    "rest",
     "api",
     "kubernetes",
     "ci/cd",
@@ -16556,6 +16825,7 @@
     "distributed systems"
    ],
    "skills_has": [
+    "rest",
     "api"
    ],
    "skills_learning": [],
@@ -16589,6 +16859,7 @@
    "desc_read": true,
    "stack": [
     "python",
+    "rest",
     "api",
     "c++",
     "go",
@@ -16598,6 +16869,7 @@
    ],
    "skills_has": [
     "python",
+    "rest",
     "api"
    ],
    "skills_learning": [
@@ -16633,10 +16905,12 @@
    "desc_read": true,
    "stack": [
     "python",
+    "rest",
     "kubernetes"
    ],
    "skills_has": [
-    "python"
+    "python",
+    "rest"
    ],
    "skills_learning": [],
    "skills_missing": [
@@ -16667,6 +16941,7 @@
    "stack": [
     "python",
     "node.js",
+    "rest",
     "c++",
     "go",
     "rust",
@@ -16676,7 +16951,8 @@
    ],
    "skills_has": [
     "python",
-    "node.js"
+    "node.js",
+    "rest"
    ],
    "skills_learning": [
     "c++"
@@ -16712,6 +16988,7 @@
    "desc_read": true,
    "stack": [
     "transformers",
+    "rest",
     "api",
     "c++",
     "aws",
@@ -16719,6 +16996,7 @@
    ],
    "skills_has": [
     "transformers",
+    "rest",
     "api"
    ],
    "skills_learning": [
@@ -16728,7 +17006,7 @@
     "aws",
     "cuda"
    ],
-   "requirements": "REQUIREMENTS | - Strong understanding of GPU architecture and programming paradigms: | - Memory hierarchy (global, shared, registers, L1/L2 cache) | - Thread/block/grid organization | - Synchronization techniques and race condition mitigation | - Proficient in C++ and GPU performance profiling tools | - Knowledge of: | - CUDA C++ API | - Memory access patterns and bandwidth optimization | - Numerical precision and quantization strategies | - Modern GPU features (e.g., tensor cores, async operations) | NICE TO HAVE | - Experience with Transformer models and attention optimization (e.g., Flash Attention) | - Familiarity with GPU kernel libraries: Cutlass, Triton, Thrust, CUB | - Background in GEMM tuning and distributed/multi-GPU compute | - Contributions to open-source GPU projects | - Research publications or conference presentations on GPU performance | BENEFITS | - Competitive s",
+   "requirements": "REQUIREMENTS | - Strong understanding of GPU architecture and programming paradigms: | - Memory hierarchy (global, shared, registers, L1/L2 cache) | - Thread/block/grid organization | - Synchronization techniques and race condition mitigation | - Proficient in C++ and GPU performance profiling tools | - Knowledge of: | - CUDA C++ API | - Memory access patterns and bandwidth optimization | - Numerical precision and quantization strategies | - Modern GPU features (e.g., tensor cores, async operations) | NICE TO HAVE | - Experience with Transformer models and attention optimization (e.g., Flash Attention) | - Familiarity with GPU kernel libraries: Cutlass, Triton, Thrust, CUB | - Background in GEMM tuning and distributed/multi-GPU compute | - Contributions to open-source GPU projects | - Research publications or conference presentations on GPU performance | BENEFITS | - Healthcare co",
    "student_rule": "",
    "company": "Baseten",
    "title": "Software Engineer - GPU Kernels",
@@ -16754,6 +17032,7 @@
     "python",
     "javascript",
     "react",
+    "rest",
     "api",
     "go",
     "kubernetes"
@@ -16762,6 +17041,7 @@
     "python",
     "javascript",
     "react",
+    "rest",
     "api"
    ],
    "skills_learning": [],
@@ -16769,7 +17049,7 @@
     "go",
     "kubernetes"
    ],
-   "requirements": "REQUIREMENTS | - Bachelor's degree or higher in Computer Science or related field | - Proficient coding abilities in one or more popular programming or scripting languages; Python, Go, or JavaScript proficiency is a plus | - Familiarity with web applications & databases | - Good taste in product, particularly developer-oriented tools | - Interest in ML/AI infrastructure and willingness to learn | - Strong collaboration and communication skills | BENEFITS | - Competitive salary and meaningful equity | - Private medical insurance for you and your dependents | - Enhanced maternity, paternity, and shared parental leave | Apply now to embark on a rewarding journey in shaping the future of AI! If you are a motivated individual with a passion for machine learning and a desire to be part of a collaborative and forward-thinking team, we would love to hear from you. | At Baseten, we are committed ",
+   "requirements": "REQUIREMENTS | - Bachelor's degree or higher in Computer Science or related field | - Proficient coding abilities in one or more popular programming or scripting languages; Python, Go, or JavaScript proficiency is a plus | - Familiarity with web applications & databases | - Good taste in product, particularly developer-oriented tools | - Interest in ML/AI infrastructure and willingness to learn | - Strong collaboration and communication skills | BENEFITS | - Healthcare coverage for you and your dependents, including no-cost options and mental health support | - Fully paid parental leave and family planning benefits | - Life and disability insurance | - Retirement savings plan | - Paid time off to rest and recharge | - Team offsites twice a year | - Lunch and snacks in the office | - Competitive salary and meaningful equity | Benefits are tailored to your location. Your recruiter can shar",
    "student_rule": "",
    "company": "Baseten",
    "title": "Software Engineer - Dedicated Inference",
@@ -16793,18 +17073,20 @@
    "desc_read": true,
    "stack": [
     "python",
+    "rest",
     "go",
     "kubernetes"
    ],
    "skills_has": [
-    "python"
+    "python",
+    "rest"
    ],
    "skills_learning": [],
    "skills_missing": [
     "go",
     "kubernetes"
    ],
-   "requirements": "REQUIREMENTS | - Strong-level proficiency in Go and/or Python. | - Have worked with Kubernetes-based deployment systems at scale | - Have experience building or operating continuous deployment platforms | - Are familiar with GitOps tooling such as ArgoCD or Flux | - Care deeply about safe production rollouts and minimizing blast radius | - Excellent developer tool culture with a focus on best practices. Bonus points if you have personally developed open-source developer tools. | - Are excited about building foundational infrastructure and are comfortable working independently on ambiguous, high-impact technical challenges | BENEFITS | - Competitive salary and meaningful equity | - Private medical insurance for you and your dependents | - Enhanced maternity, paternity, and shared parental leave | Apply now to embark on a rewarding journey in shaping the future of AI! If you are a motivate",
+   "requirements": "REQUIREMENTS | - Strong-level proficiency in Go and/or Python. | - Have worked with Kubernetes-based deployment systems at scale | - Have experience building or operating continuous deployment platforms | - Are familiar with GitOps tooling such as ArgoCD or Flux | - Care deeply about safe production rollouts and minimizing blast radius | - Excellent developer tool culture with a focus on best practices. Bonus points if you have personally developed open-source developer tools. | - Are excited about building foundational infrastructure and are comfortable working independently on ambiguous, high-impact technical challenges | BENEFITS | - Healthcare coverage for you and your dependents, including no-cost options and mental health support | - Fully paid parental leave and family planning benefits | - Life and disability insurance | - Retirement savings plan | - Paid time off to rest and rec",
    "student_rule": "",
    "company": "Baseten",
    "title": "Software Engineer - Continuous Delivery",
@@ -16826,11 +17108,15 @@
    "years_text": "",
    "grad_text": "",
    "desc_read": true,
-   "stack": [],
-   "skills_has": [],
+   "stack": [
+    "rest"
+   ],
+   "skills_has": [
+    "rest"
+   ],
    "skills_learning": [],
    "skills_missing": [],
-   "requirements": "requirements, propose crisp technical approaches, ship iteratively, and raise the bar on quality and velocity. | - Debug and resolve production issues with urgency, communicating clearly with stakeholders and closing the loop with durable fixes. | REQUIREMENTS | - Bachelor's degree or higher in Computer Science or related field | - Experience with billing systems or building internal tools | - Deep knowledge of the web stack & databases | - Strong collaboration and communication skills | BENEFITS | - Competitive salary and meaningful equity | - Private medical insurance for you and your dependents | - Enhanced maternity, paternity, and shared parental leave | Apply now to embark on a rewarding journey in shaping the future of AI! If you are a motivated individual with a passion for machine learning and a desire to be part of a collaborative and forward-thinking team, we would love to hea",
+   "requirements": "requirements, propose crisp technical approaches, ship iteratively, and raise the bar on quality and velocity. | - Debug and resolve production issues with urgency, communicating clearly with stakeholders and closing the loop with durable fixes. | REQUIREMENTS | - Bachelor's degree or higher in Computer Science or related field | - Experience with billing systems or building internal tools | - Deep knowledge of the web stack & databases | - Strong collaboration and communication skills | BENEFITS | - Healthcare coverage for you and your dependents, including no-cost options and mental health support | - Fully paid parental leave and family planning benefits | - Life and disability insurance | - Retirement savings plan | - Paid time off to rest and recharge | - Team offsites twice a year | - Lunch and snacks in the office | - Competitive salary and meaningful equity | Benefits are tailore",
    "student_rule": "",
    "company": "Baseten",
    "title": "Software Engineer - Billing & Internal Tooling",
@@ -16854,6 +17140,7 @@
    "desc_read": true,
    "stack": [
     "python",
+    "rest",
     "go",
     "ruby",
     "docker",
@@ -16862,7 +17149,8 @@
     "llm"
    ],
    "skills_has": [
-    "python"
+    "python",
+    "rest"
    ],
    "skills_learning": [],
    "skills_missing": [
@@ -16896,12 +17184,15 @@
    "grad_text": "",
    "desc_read": true,
    "stack": [
+    "rest",
     "aws",
     "gcp",
     "docker",
     "ci/cd"
    ],
-   "skills_has": [],
+   "skills_has": [
+    "rest"
+   ],
    "skills_learning": [],
    "skills_missing": [
     "aws",
@@ -16909,7 +17200,7 @@
     "docker",
     "ci/cd"
    ],
-   "requirements": "REQUIREMENTS | - 3+ years of experience in a Security Engineer or similar security-focused role, preferably in a fast-paced startup environment. | - Strong knowledge of cloud security (AWS/GCP), container security, and infrastructure-as-code best practices. | - Hands-on experience with security tooling (SIEM, IDS/IPS, vulnerability scanners) and scripting languages to automate security tasks. | - Familiarity with compliance frameworks such as SOC 2, ISO 27001, and GDPR, and the ability to translate requirements into actionable security controls. | - Incident response expertise, including forensic analysis and root cause investigation. | - Excellent communication skills and the ability to collaborate with cross-functional teams to promote a security-first culture. | BENEFITS | - Competitive salary and meaningful equity | - Private medical insurance for you and your dependents | - Enhanced",
+   "requirements": "REQUIREMENTS | - 3+ years of experience in a Security Engineer or similar security-focused role, preferably in a fast-paced startup environment. | - Strong knowledge of cloud security (AWS/GCP), container security, and infrastructure-as-code best practices. | - Hands-on experience with security tooling (SIEM, IDS/IPS, vulnerability scanners) and scripting languages to automate security tasks. | - Familiarity with compliance frameworks such as SOC 2, ISO 27001, and GDPR, and the ability to translate requirements into actionable security controls. | - Incident response expertise, including forensic analysis and root cause investigation. | - Excellent communication skills and the ability to collaborate with cross-functional teams to promote a security-first culture. | BENEFITS | - Healthcare coverage for you and your dependents, including no-cost options and mental health support | - Fully ",
    "student_rule": "",
    "company": "Baseten",
    "title": "Security Engineer",
@@ -16933,18 +17224,20 @@
    "desc_read": true,
    "stack": [
     "python",
+    "rest",
     "api",
     "docker"
    ],
    "skills_has": [
     "python",
+    "rest",
     "api"
    ],
    "skills_learning": [],
    "skills_missing": [
     "docker"
    ],
-   "requirements": "REQUIREMENTS | - Bachelor's, Master's, or Ph.D. degree in Computer Science, Engineering, Mathematics, or related field. | - 2+ years of professional work experience in a fast-paced, high-growth environment. | - Demonstrated experience with one or more general-purpose programming languages in a production-level environment, with a strong preference for Python. | - Familiarity with AI/ML pipelines and the lifecycle of ML model development and deployment. | - Strong communication skills, particularly on complex technical topics. | - Experience in building or optimizing AI/ML projects is highly valued. | BENEFITS | - Competitive salary and meaningful equity | - Private medical insurance for you and your dependents | - Enhanced maternity, paternity, and shared parental leave | Apply now to embark on a rewarding journey in shaping the future of AI! If you are a motivated individual with a pass",
+   "requirements": "REQUIREMENTS | - Bachelor's, Master's, or Ph.D. degree in Computer Science, Engineering, Mathematics, or related field. | - 2+ years of professional work experience in a fast-paced, high-growth environment. | - Demonstrated experience with one or more general-purpose programming languages in a production-level environment, with a strong preference for Python. | - Familiarity with AI/ML pipelines and the lifecycle of ML model development and deployment. | - Strong communication skills, particularly on complex technical topics. | - Experience in building or optimizing AI/ML projects is highly valued. | BENEFITS | - Healthcare coverage for you and your dependents, including no-cost options and mental health support | - Fully paid parental leave and family planning benefits | - Life and disability insurance | - Retirement savings plan | - Paid time off to rest and recharge | - Team offsites ",
    "student_rule": "",
    "company": "Baseten",
    "title": "Forward Deployed Engineer",
@@ -18432,41 +18725,6 @@
    "first_seen": "2026-11-03"
   },
   {
-   "id": "greenhouse:gitlab:8922249002",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "",
-   "desc_read": true,
-   "stack": [
-    "javascript",
-    "react",
-    "ruby"
-   ],
-   "skills_has": [
-    "javascript",
-    "react"
-   ],
-   "skills_learning": [],
-   "skills_missing": [
-    "ruby"
-   ],
-   "requirements": "requirements into resilient, well-tested solutions. | Integrate subscription lifecycle workflows safely with billing, customer account, and internal admin systems. | Write maintainable, well-tested code and follow engineering practices for rollout safety and monitoring. | Participate in code reviews and provide thoughtful, constructive feedback. | Identify and reduce technical debt and architectural risk in the subscription lifecycle. | Participate in incident response for subscription and renewal issues, given their potential impact on revenue and customer access. | Take part in on-call or operational support where your team’s ownership model requires it. | What you'll bring | Professional experience as a fullstack engineer and confidence working across frontend and backend code. | Our purchase applications use Ruby on Rails (Must have) and Vue.js. (preferred) or React. | Experience",
-   "student_rule": "",
-   "company": "GitLab",
-   "title": "Intermediate Fullstack Engineer, Subscription Lifecycle",
-   "via": "",
-   "location": "Remote, Canada; Remote, United States",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922249002",
-   "ats": "greenhouse",
-   "posted": "2026-12-21",
-   "level_hint": "unlevelled",
-   "remote": true,
-   "contract": false,
-   "pathway_hint": "A",
-   "tier": "2",
-   "first_seen": "2026-11-03"
-  },
-  {
    "id": "greenhouse:robinhood:8348035",
    "min_years": 3,
    "years_text": "t and roll out.     What you bring      3+ years of hands-on experience administering and c",
@@ -18955,47 +19213,6 @@
    "first_seen": "2026-11-01"
   },
   {
-   "id": "greenhouse:tailscale:4721713005",
-   "min_years": null,
-   "years_text": "",
-   "grad_text": "You'll work directly with reference customers on integrations and own the production bar on prototypes that graduate into Tailscale's product surface area, ensuring the security, review, and operational practices that wr",
-   "desc_read": true,
-   "stack": [
-    "python",
-    "typescript",
-    "api",
-    "go",
-    "rust",
-    "llm"
-   ],
-   "skills_has": [
-    "python",
-    "typescript",
-    "api"
-   ],
-   "skills_learning": [],
-   "skills_missing": [
-    "go",
-    "rust",
-    "llm"
-   ],
-   "requirements": "qualifications. We encourage you to help us break that statistic! | About Tailscale | Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. | About the Role | Join our Strategic Projects team, reporting to the team's Engineering Manager and ultimately into our co-founder and Chief Strategy Officer. This team exists to show developers and organizations why Tailscale should be their default connectivity substrate, both for i",
-   "student_rule": "",
-   "company": "Tailscale",
-   "title": "Software Engineer, Strategic Projects",
-   "via": "",
-   "location": "Remote (Canada)",
-   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4721713005",
-   "ats": "greenhouse",
-   "posted": "2026-12-16",
-   "level_hint": "unlevelled",
-   "remote": true,
-   "contract": false,
-   "pathway_hint": "A",
-   "tier": "2",
-   "first_seen": "2026-11-01"
-  },
-  {
    "id": "greenhouse:tailscale:4732874005",
    "min_years": null,
    "years_text": "",
@@ -19027,6 +19244,47 @@
    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4732874005",
    "ats": "greenhouse",
    "posted": "2026-12-16",
+   "level_hint": "unlevelled",
+   "remote": true,
+   "contract": false,
+   "pathway_hint": "A",
+   "tier": "2",
+   "first_seen": "2026-11-01"
+  },
+  {
+   "id": "greenhouse:tailscale:4721713005",
+   "min_years": null,
+   "years_text": "",
+   "grad_text": "You'll work directly with reference customers on integrations and own the production bar on prototypes that graduate into Tailscale's product surface area, ensuring the security, review, and operational practices that wr",
+   "desc_read": true,
+   "stack": [
+    "python",
+    "typescript",
+    "api",
+    "go",
+    "rust",
+    "llm"
+   ],
+   "skills_has": [
+    "python",
+    "typescript",
+    "api"
+   ],
+   "skills_learning": [],
+   "skills_missing": [
+    "go",
+    "rust",
+    "llm"
+   ],
+   "requirements": "qualifications. We encourage you to help us break that statistic! | About Tailscale | Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. | About the Role | This team exists to show developers and organizations why Tailscale should be their default connectivity substrate, both for internal infrastructure and for embedding into customer-facing products. Aperture, our identity-aware LLM gateway, is one such initiative. | T",
+   "student_rule": "",
+   "company": "Tailscale",
+   "title": "Software Engineer, Aperture",
+   "via": "",
+   "location": "Remote (Canada)",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4721713005",
+   "ats": "greenhouse",
+   "posted": "2026-12-22",
    "level_hint": "unlevelled",
    "remote": true,
    "contract": false,
@@ -19636,7 +19894,7 @@
    "location": "Remote - Ontario, Canada",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/6512458",
    "ats": "greenhouse",
-   "posted": "2026-12-15",
+   "posted": "2026-12-22",
    "level_hint": "unlevelled",
    "remote": true,
    "contract": false,
@@ -19855,7 +20113,7 @@
    "location": "Toronto",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8313374",
    "ats": "greenhouse",
-   "posted": "2026-12-08",
+   "posted": "2026-12-22",
    "level_hint": "mid",
    "remote": false,
    "contract": false,
@@ -19918,7 +20176,7 @@
    "location": "Toronto",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8153137",
    "ats": "greenhouse",
-   "posted": "2026-12-18",
+   "posted": "2026-12-22",
    "level_hint": "unlevelled",
    "remote": false,
    "contract": false,
@@ -20020,38 +20278,6 @@
    "via": "",
    "location": "Toronto, Canada",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8733597002?gh_jid=8733597002",
-   "ats": "greenhouse",
-   "posted": "2026-12-14",
-   "level_hint": "unlevelled",
-   "remote": false,
-   "contract": false,
-   "pathway_hint": "A",
-   "tier": "2",
-   "first_seen": "2026-11-01"
-  },
-  {
-   "id": "greenhouse:lyft:8811738002",
-   "min_years": 3,
-   "years_text": "eferred), or relevant work experience   3+ years of industry experience in a data science o",
-   "grad_text": "",
-   "desc_read": true,
-   "stack": [
-    "python",
-    "sql"
-   ],
-   "skills_has": [
-    "python",
-    "sql"
-   ],
-   "skills_learning": [],
-   "skills_missing": [],
-   "requirements": "preferred), or relevant work experience | 3+ years of industry experience in a data science or analytics role | Proficiency in SQL, with the ability to write structured and efficient queries on large datasets | Programming experience, especially with data science and visualization libraries in Python or R | Strong oral and written communication skills, and the ability to collaborate with and influence cross-functional partners | Benefits: | Extended health and dental coverage options, along with life insurance and disability benefits | Mental health benefits | Family building benefits | Child care and pet benefits | Access to a Lyft funded Health Care Savings Account | RRSP plan with company match to help save for your future | In addition to provincial observed holidays, salaried team members are covered under Lyft's flexible paid time off policy. The policy allows team members to",
-   "student_rule": "",
-   "company": "Lyft",
-   "title": "Data Science, Metrics",
-   "via": "",
-   "location": "Toronto, Canada",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8811738002?gh_jid=8811738002",
    "ats": "greenhouse",
    "posted": "2026-12-14",
    "level_hint": "unlevelled",
@@ -20385,7 +20611,7 @@
    "location": "Remote, Canada",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922427002",
    "ats": "greenhouse",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "level_hint": "unlevelled",
    "remote": true,
    "contract": false,
