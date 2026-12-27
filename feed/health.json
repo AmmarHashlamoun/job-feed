@@ -1,12 +1,12 @@
 {
  "summary": {
-  "generated_at": "2026-12-27T01:21:40Z",
+  "generated_at": "2026-12-27T10:53:36Z",
   "boards": 365,
   "ok": 272,
   "failed": 93,
-  "jobs_seen": 31969,
-  "jobs_kept": 616,
-  "new_today": 12
+  "jobs_seen": 31669,
+  "jobs_kept": 591,
+  "new_today": 9
  },
  "boards": [
   {
@@ -33,6 +33,16 @@
    "company": "Adobe",
    "ats": "workday",
    "token": "adobe",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
+   "company": "Altera",
+   "ats": "workday",
+   "token": "altera",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -140,29 +150,9 @@
    "resolved": ""
   },
   {
-   "company": "BlackBerry (QNX)",
-   "ats": "workday",
-   "token": "bb",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "Borrowell",
    "ats": "workable",
    "token": "borrowell",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Cadence Design Systems",
-   "ats": "workday",
-   "token": "cadence",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -193,6 +183,16 @@
    "company": "Canadian Tire Corporation",
    "ats": "workday",
    "token": "canadiantirecorporation",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
+   "company": "Centric Software",
+   "ats": "workday",
+   "token": "centricsoftware",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -670,9 +670,9 @@
    "resolved": ""
   },
   {
-   "company": "Rockwell Automation",
+   "company": "Revvity",
    "ats": "workday",
-   "token": "rockwellautomation",
+   "token": "revvity",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -680,7 +680,7 @@
    "resolved": ""
   },
   {
-   "company": "Rockwell Automation (OTTO, Clearpath) early careers",
+   "company": "Rockwell Automation",
    "ats": "workday",
    "token": "rockwellautomation",
    "ok": false,
@@ -693,16 +693,6 @@
    "company": "RTX (Collins, Pratt)",
    "ats": "workday",
    "token": "globalhr",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Samsung Research",
-   "ats": "workday",
-   "token": "sec",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -823,6 +813,16 @@
    "company": "TMX Group",
    "ats": "workday",
    "token": "tmx",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
+   "company": "Trend Micro",
+   "ats": "workday",
+   "token": "trendmicro",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -1015,7 +1015,7 @@
    "token": "careers.aircanada.com/ca/en",
    "ok": true,
    "seen": 48,
-   "kept": 3,
+   "kept": 2,
    "error": "",
    "resolved": ""
   },
@@ -1040,22 +1040,12 @@
    "resolved": ""
   },
   {
-   "company": "Altera",
-   "ats": "workday",
-   "token": "altera",
-   "ok": true,
-   "seen": 9,
-   "kept": 3,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "Amazon (incl. Robotics)",
    "ats": "amazon",
    "token": "amazon",
    "ok": true,
    "seen": 326,
-   "kept": 46,
+   "kept": 45,
    "error": "",
    "resolved": ""
   },
@@ -1170,6 +1160,16 @@
    "resolved": ""
   },
   {
+   "company": "BlackBerry (QNX)",
+   "ats": "workday",
+   "token": "bb",
+   "ok": true,
+   "seen": 12,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "BlackLine",
    "ats": "workday",
    "token": "blackline",
@@ -1240,11 +1240,21 @@
    "resolved": "greenhouse:c3iot"
   },
   {
+   "company": "Cadence Design Systems",
+   "ats": "workday",
+   "token": "cadence",
+   "ok": true,
+   "seen": 13,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Canada Post",
    "ats": "rmk",
    "token": "jobs.canadapost.ca",
    "ok": true,
-   "seen": 471,
+   "seen": 470,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1264,7 +1274,7 @@
    "ats": "rmk",
    "token": "careers.capgemini.com",
    "ok": true,
-   "seen": 91,
+   "seen": 88,
    "kept": 12,
    "error": "",
    "resolved": ""
@@ -1276,16 +1286,6 @@
    "ok": true,
    "seen": 73,
    "kept": 6,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "Centric Software",
-   "ats": "workday",
-   "token": "centricsoftware",
-   "ok": true,
-   "seen": 3,
-   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -1354,7 +1354,7 @@
    "ats": "greenhouse",
    "token": "cloudflare",
    "ok": true,
-   "seen": 542,
+   "seen": 541,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1364,7 +1364,7 @@
    "ats": "rmk",
    "token": "careers.cn.ca",
    "ok": true,
-   "seen": 27,
+   "seen": 22,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1454,7 +1454,7 @@
    "ats": "greenhouse",
    "token": "databricks",
    "ok": true,
-   "seen": 719,
+   "seen": 717,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -1474,7 +1474,7 @@
    "ats": "dayforce",
    "token": "mydayforce",
    "ok": true,
-   "seen": 116,
+   "seen": 115,
    "kept": 3,
    "error": "",
    "resolved": ""
@@ -1524,8 +1524,8 @@
    "ats": "rmk",
    "token": "careers.deloitte.ca",
    "ok": true,
-   "seen": 331,
-   "kept": 21,
+   "seen": 20,
+   "kept": 2,
    "error": "",
    "resolved": ""
   },
@@ -1885,7 +1885,7 @@
    "token": "genesys",
    "ok": true,
    "seen": 2,
-   "kept": 0,
+   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -2624,7 +2624,7 @@
    "ats": "phenom",
    "token": "careers.opentext.com/us/en",
    "ok": true,
-   "seen": 315,
+   "seen": 316,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2860,16 +2860,6 @@
    "resolved": "ashby:replit"
   },
   {
-   "company": "Revvity",
-   "ats": "workday",
-   "token": "revvity",
-   "ok": true,
-   "seen": 1,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "Rewind",
    "ats": "ashby",
    "token": "rewind",
@@ -2904,7 +2894,7 @@
    "ats": "greenhouse",
    "token": "robinhood",
    "ok": true,
-   "seen": 217,
+   "seen": 218,
    "kept": 7,
    "error": "",
    "resolved": ""
@@ -2915,6 +2905,16 @@
    "token": "rockstargames",
    "ok": true,
    "seen": 18,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Rockwell Automation (OTTO, Clearpath) early careers",
+   "ats": "workday",
+   "token": "rockwellautomation",
+   "ok": true,
+   "seen": 3,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2964,8 +2964,18 @@
    "ats": "greenhouse",
    "token": "samsara",
    "ok": true,
-   "seen": 314,
+   "seen": 324,
    "kept": 4,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Samsung Research",
+   "ats": "workday",
+   "token": "sec",
+   "ok": true,
+   "seen": 6,
+   "kept": 0,
    "error": "",
    "resolved": ""
   },
@@ -2994,7 +3004,7 @@
    "ats": "greenhouse",
    "token": "scaleai",
    "ok": true,
-   "seen": 145,
+   "seen": 150,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3330,16 +3340,6 @@
    "resolved": ""
   },
   {
-   "company": "Trend Micro",
-   "ats": "workday",
-   "token": "trendmicro",
-   "ok": true,
-   "seen": 13,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
    "company": "TribalScale",
    "ats": "greenhouse",
    "token": "tribalscale",
@@ -3584,8 +3584,8 @@
    "ats": "rmk",
    "token": "careers.wipro.com",
    "ok": true,
-   "seen": 22,
-   "kept": 6,
+   "seen": 21,
+   "kept": 5,
    "error": "",
    "resolved": ""
   },
