@@ -1,12 +1,12 @@
 {
  "summary": {
-  "generated_at": "2026-12-31T00:50:14Z",
+  "generated_at": "2026-12-31T02:18:29Z",
   "boards": 365,
-  "ok": 272,
-  "failed": 93,
-  "jobs_seen": 31801,
-  "jobs_kept": 615,
-  "new_today": 18
+  "ok": 297,
+  "failed": 68,
+  "jobs_seen": 31868,
+  "jobs_kept": 639,
+  "new_today": 47
  },
  "boards": [
   {
@@ -30,16 +30,6 @@
    "resolved": ""
   },
   {
-   "company": "Altera",
-   "ats": "workday",
-   "token": "altera",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "AMD (careers site)",
    "ats": "jibe",
    "token": "careers.amd.com",
@@ -50,23 +40,13 @@
    "resolved": ""
   },
   {
-   "company": "Analog Devices",
-   "ats": "workday",
-   "token": "analogdevices",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "Anysphere (Cursor)",
    "ats": "auto",
    "token": "anysphere;cursor",
    "ok": false,
    "seen": 0,
    "kept": 0,
-   "error": "no board found (smartrecruiters:anysphere:empty board, greenhouse:anysphere:404, lever:anysphere:404, ashby:anysphere:404, workable:anysphere:429, bamboohr:anysphere:JSONDecodeError, recruitee:anysphe",
+   "error": "no board found (smartrecruiters:anysphere:empty board, greenhouse:anysphere:404, lever:anysphere:404, ashby:anysphere:404, workable:anysphere:404, bamboohr:anysphere:JSONDecodeError, recruitee:anysphe",
    "resolved": ""
   },
   {
@@ -110,16 +90,6 @@
    "resolved": ""
   },
   {
-   "company": "Arctic Wolf",
-   "ats": "workday",
-   "token": "arcticwolf",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "Atlassian",
    "ats": "auto",
    "token": "atlassian",
@@ -153,16 +123,6 @@
    "company": "BlackBerry (QNX)",
    "ats": "workday",
    "token": "bb",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Borrowell",
-   "ats": "workable",
-   "token": "borrowell",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -220,23 +180,13 @@
    "resolved": ""
   },
   {
-   "company": "Cisco",
-   "ats": "workday",
-   "token": "cisco",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "Clearpath (legacy board)",
    "ats": "auto",
    "token": "clearpathrobotics;clearpath",
    "ok": false,
    "seen": 0,
    "kept": 0,
-   "error": "no board found (smartrecruiters:clearpathrobotics:empty board, greenhouse:clearpathrobotics:404, lever:clearpathrobotics:404, ashby:clearpathrobotics:404, workable:clearpathrobotics:429, bamboohr:clea",
+   "error": "no board found (smartrecruiters:clearpathrobotics:empty board, greenhouse:clearpathrobotics:404, lever:clearpathrobotics:404, ashby:clearpathrobotics:404, workable:clearpathrobotics:404, bamboohr:clea",
    "resolved": ""
   },
   {
@@ -270,16 +220,6 @@
    "resolved": ""
   },
   {
-   "company": "Danaher (SCIEX)",
-   "ats": "workday",
-   "token": "danaher",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "Dejero",
    "ats": "auto",
    "token": "dejero",
@@ -297,26 +237,6 @@
    "seen": 0,
    "kept": 0,
    "error": "no board found (smartrecruiters:ecobee:empty board, greenhouse:ecobee:404, lever:ecobee:404, ashby:ecobee:404, workable:ecobee:404, bamboohr:ecobee:JSONDecodeError, recruitee:ecobee:404)",
-   "resolved": ""
-  },
-  {
-   "company": "Enbridge",
-   "ats": "workday",
-   "token": "enbridge",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Entrust",
-   "ats": "workday",
-   "token": "entrust",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
    "resolved": ""
   },
   {
@@ -340,79 +260,19 @@
    "resolved": ""
   },
   {
-   "company": "GE Vernova",
-   "ats": "workday",
-   "token": "gevernova",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "General Motors",
-   "ats": "workday",
-   "token": "generalmotors",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Genesys",
-   "ats": "workday",
-   "token": "genesys",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "Haply Robotics",
    "ats": "auto",
    "token": "haply;haplyrobotics",
    "ok": false,
    "seen": 0,
    "kept": 0,
-   "error": "no board found (smartrecruiters:haply:empty board, greenhouse:haply:404, lever:haply:404, ashby:haply:404, workable:haply:429, bamboohr:haply:JSONDecodeError, recruitee:haply:404, greenhouse:haplyrobo",
+   "error": "no board found (smartrecruiters:haply:empty board, greenhouse:haply:404, lever:haply:404, ashby:haply:404, bamboohr:haply:JSONDecodeError, recruitee:haply:404, greenhouse:haplyrobotics:404, lever:hapl",
    "resolved": ""
   },
   {
    "company": "Harris Computer (Constellation)",
    "ats": "workday",
    "token": "harriscomputer",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Hitachi (Rail)",
-   "ats": "workday",
-   "token": "hitachi",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "HPE",
-   "ats": "workday",
-   "token": "hpe",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Intel",
-   "ats": "workday",
-   "token": "intel",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -466,7 +326,7 @@
    "ok": false,
    "seen": 0,
    "kept": 0,
-   "error": "no board found (smartrecruiters:kinova:empty board, greenhouse:kinova:404, lever:kinova:404, ashby:kinova:404, workable:kinova:429, bamboohr:kinova:JSONDecodeError, recruitee:kinova:404)",
+   "error": "no board found (smartrecruiters:kinova:empty board, greenhouse:kinova:404, lever:kinova:404, ashby:kinova:404, workable:kinova:404, bamboohr:kinova:JSONDecodeError, recruitee:kinova:404)",
    "resolved": ""
   },
   {
@@ -477,16 +337,6 @@
    "seen": 0,
    "kept": 0,
    "error": "<urlopen error timed out>",
-   "resolved": ""
-  },
-  {
-   "company": "Lumentum",
-   "ats": "workday",
-   "token": "lumentum",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
    "resolved": ""
   },
   {
@@ -530,16 +380,6 @@
    "resolved": ""
   },
   {
-   "company": "Motorola Solutions",
-   "ats": "workday",
-   "token": "motorolasolutions",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "Northslope",
    "ats": "auto",
    "token": "northslope;northslopetechnologies",
@@ -567,26 +407,6 @@
    "seen": 0,
    "kept": 0,
    "error": "no board found (smartrecruiters:nuportrobotics:empty board, greenhouse:nuportrobotics:404, lever:nuportrobotics:404, ashby:nuportrobotics:404, workable:nuportrobotics:404, bamboohr:nuportrobotics:JSON",
-   "resolved": ""
-  },
-  {
-   "company": "Nuvei",
-   "ats": "workable",
-   "token": "nuvei",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "NVIDIA",
-   "ats": "workday",
-   "token": "nvidia",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
    "resolved": ""
   },
   {
@@ -620,16 +440,6 @@
    "resolved": ""
   },
   {
-   "company": "PayPal",
-   "ats": "workday",
-   "token": "paypal",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
    "company": "Porter Airlines",
    "ats": "jibe",
    "token": "careers.flyporter.com",
@@ -640,9 +450,9 @@
    "resolved": ""
   },
   {
-   "company": "Red Hat",
+   "company": "Rakuten Kobo",
    "ats": "workday",
-   "token": "redhat",
+   "token": "rakuten",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -663,46 +473,6 @@
    "company": "Revvity",
    "ats": "workday",
    "token": "revvity",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Rockwell Automation (OTTO, Clearpath) early careers",
-   "ats": "workday",
-   "token": "rockwellautomation",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "RTX (Collins, Pratt)",
-   "ats": "workday",
-   "token": "globalhr",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Samsung Research",
-   "ats": "workday",
-   "token": "sec",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Semtech",
-   "ats": "workday",
-   "token": "semtech",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -820,6 +590,16 @@
    "resolved": ""
   },
   {
+   "company": "Trend Micro",
+   "ats": "workday",
+   "token": "trendmicro",
+   "ok": false,
+   "seen": 0,
+   "kept": 0,
+   "error": "HTTP 429",
+   "resolved": ""
+  },
+  {
    "company": "Trexo Robotics",
    "ats": "auto",
    "token": "trexorobotics;trexo",
@@ -843,16 +623,6 @@
    "company": "Trimble",
    "ats": "workday",
    "token": "trimble",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Unity",
-   "ats": "workday",
-   "token": "unitytech",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -896,7 +666,7 @@
    "ok": false,
    "seen": 0,
    "kept": 0,
-   "error": "no board found (smartrecruiters:vention:empty board, greenhouse:vention:404, lever:vention:404, ashby:vention:404, workable:vention:429, bamboohr:vention:JSONDecodeError, recruitee:vention:404)",
+   "error": "no board found (smartrecruiters:vention:empty board, greenhouse:vention:404, lever:vention:404, ashby:vention:404, bamboohr:vention:JSONDecodeError, recruitee:vention:404)",
    "resolved": ""
   },
   {
@@ -913,26 +683,6 @@
    "company": "Volaris Group (Constellation)",
    "ats": "workday",
    "token": "volarisgroup",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Workday",
-   "ats": "workday",
-   "token": "workday",
-   "ok": false,
-   "seen": 0,
-   "kept": 0,
-   "error": "HTTP 429",
-   "resolved": ""
-  },
-  {
-   "company": "Workday (all roles)",
-   "ats": "workday",
-   "token": "workday",
    "ok": false,
    "seen": 0,
    "kept": 0,
@@ -1025,7 +775,7 @@
    "token": "careers.aircanada.com/ca/en",
    "ok": true,
    "seen": 40,
-   "kept": 2,
+   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -1050,11 +800,21 @@
    "resolved": ""
   },
   {
+   "company": "Altera",
+   "ats": "workday",
+   "token": "altera",
+   "ok": true,
+   "seen": 9,
+   "kept": 3,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Amazon (incl. Robotics)",
    "ats": "amazon",
    "token": "amazon",
    "ok": true,
-   "seen": 319,
+   "seen": 321,
    "kept": 45,
    "error": "",
    "resolved": ""
@@ -1070,11 +830,31 @@
    "resolved": "ashby:ambiencehealthcare"
   },
   {
+   "company": "Analog Devices",
+   "ats": "workday",
+   "token": "analogdevices",
+   "ok": true,
+   "seen": 4,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Anduril",
    "ats": "greenhouse",
    "token": "andurilindustries",
    "ok": true,
    "seen": 2639,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Arctic Wolf",
+   "ats": "workday",
+   "token": "arcticwolf",
+   "ok": true,
+   "seen": 10,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1190,6 +970,16 @@
    "resolved": ""
   },
   {
+   "company": "Borrowell",
+   "ats": "workable",
+   "token": "borrowell",
+   "ok": true,
+   "seen": 5,
+   "kept": 1,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Bosch",
    "ats": "smartrecruiters",
    "token": "BoschGroup",
@@ -1244,7 +1034,7 @@
    "ats": "rmk",
    "token": "jobs.canadapost.ca",
    "ok": true,
-   "seen": 473,
+   "seen": 22,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1296,6 +1086,16 @@
    "ok": true,
    "seen": 109,
    "kept": 10,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Cisco",
+   "ats": "workday",
+   "token": "cisco",
+   "ok": true,
+   "seen": 20,
+   "kept": 2,
    "error": "",
    "resolved": ""
   },
@@ -1364,7 +1164,7 @@
    "ats": "rmk",
    "token": "careers.cn.ca",
    "ok": true,
-   "seen": 19,
+   "seen": 17,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -1450,6 +1250,16 @@
    "resolved": ""
   },
   {
+   "company": "Danaher (SCIEX)",
+   "ats": "workday",
+   "token": "danaher",
+   "ok": true,
+   "seen": 36,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Databricks",
    "ats": "greenhouse",
    "token": "databricks",
@@ -1524,7 +1334,7 @@
    "ats": "rmk",
    "token": "careers.deloitte.ca",
    "ok": true,
-   "seen": 392,
+   "seen": 386,
    "kept": 25,
    "error": "",
    "resolved": ""
@@ -1700,12 +1510,32 @@
    "resolved": "ashby:elevenlabs"
   },
   {
+   "company": "Enbridge",
+   "ats": "workday",
+   "token": "enbridge",
+   "ok": true,
+   "seen": 19,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Enghouse Systems",
    "ats": "bamboohr",
    "token": "enghouse",
    "ok": true,
    "seen": 7,
    "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Entrust",
+   "ats": "workday",
+   "token": "entrust",
+   "ok": true,
+   "seen": 8,
+   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -1870,12 +1700,42 @@
    "resolved": ""
   },
   {
+   "company": "GE Vernova",
+   "ats": "workday",
+   "token": "gevernova",
+   "ok": true,
+   "seen": 26,
+   "kept": 3,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "General Dynamics Mission Systems",
    "ats": "smartrecruiters",
    "token": "GDMSI",
    "ok": true,
    "seen": 34,
    "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "General Motors",
+   "ats": "workday",
+   "token": "generalmotors",
+   "ok": true,
+   "seen": 29,
+   "kept": 2,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Genesys",
+   "ats": "workday",
+   "token": "genesys",
+   "ok": true,
+   "seen": 2,
+   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -2040,6 +1900,16 @@
    "resolved": "ashby:hightouch"
   },
   {
+   "company": "Hitachi (Rail)",
+   "ats": "workday",
+   "token": "hitachi",
+   "ok": true,
+   "seen": 138,
+   "kept": 1,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "HOOPP",
    "ats": "workday",
    "token": "hoopp",
@@ -2066,6 +1936,16 @@
    "ok": true,
    "seen": 65,
    "kept": 6,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "HPE",
+   "ats": "workday",
+   "token": "hpe",
+   "ok": true,
+   "seen": 20,
+   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -2166,6 +2046,16 @@
    "ok": true,
    "seen": 69,
    "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Intel",
+   "ats": "workday",
+   "token": "intel",
+   "ok": true,
+   "seen": 3,
+   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -2340,6 +2230,16 @@
    "resolved": ""
   },
   {
+   "company": "Lumentum",
+   "ats": "workday",
+   "token": "lumentum",
+   "ok": true,
+   "seen": 13,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Lux Capital portfolio",
    "ats": "getro",
    "token": "jobs.luxcapital.com",
@@ -2500,6 +2400,16 @@
    "resolved": ""
   },
   {
+   "company": "Motorola Solutions",
+   "ats": "workday",
+   "token": "motorolasolutions",
+   "ok": true,
+   "seen": 27,
+   "kept": 3,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Mozilla",
    "ats": "greenhouse",
    "token": "mozilla",
@@ -2564,8 +2474,28 @@
    "ats": "greenhouse",
    "token": "nuro",
    "ok": true,
-   "seen": 98,
+   "seen": 99,
    "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Nuvei",
+   "ats": "workable",
+   "token": "nuvei",
+   "ok": true,
+   "seen": 50,
+   "kept": 2,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "NVIDIA",
+   "ats": "workday",
+   "token": "nvidia",
+   "ok": true,
+   "seen": 19,
+   "kept": 3,
    "error": "",
    "resolved": ""
   },
@@ -2584,7 +2514,7 @@
    "ats": "greenhouse",
    "token": "okta",
    "ok": true,
-   "seen": 308,
+   "seen": 307,
    "kept": 2,
    "error": "",
    "resolved": ""
@@ -2645,6 +2575,16 @@
    "token": "oxa",
    "ok": true,
    "seen": 7,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "PayPal",
+   "ats": "workday",
+   "token": "paypal",
+   "ok": true,
+   "seen": 1,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -2830,12 +2770,12 @@
    "resolved": ""
   },
   {
-   "company": "Rakuten Kobo",
+   "company": "Red Hat",
    "ats": "workday",
-   "token": "rakuten",
+   "token": "redhat",
    "ok": true,
-   "seen": 12,
-   "kept": 3,
+   "seen": 1,
+   "kept": 0,
    "error": "",
    "resolved": ""
   },
@@ -2930,6 +2870,16 @@
    "resolved": ""
   },
   {
+   "company": "Rockwell Automation (OTTO, Clearpath) early careers",
+   "ats": "workday",
+   "token": "rockwellautomation",
+   "ok": true,
+   "seen": 3,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Rogers Communications",
    "ats": "rmk",
    "token": "jobs.rogers.com",
@@ -2946,6 +2896,16 @@
    "ok": true,
    "seen": 0,
    "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "RTX (Collins, Pratt)",
+   "ats": "workday",
+   "token": "globalhr",
+   "ok": true,
+   "seen": 39,
+   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -2980,6 +2940,16 @@
    "resolved": ""
   },
   {
+   "company": "Samsung Research",
+   "ats": "workday",
+   "token": "sec",
+   "ok": true,
+   "seen": 5,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
    "company": "Sanctuary AI",
    "ats": "ashby",
    "token": "sanctuary",
@@ -3005,6 +2975,16 @@
    "token": "scaleai",
    "ok": true,
    "seen": 152,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Semtech",
+   "ats": "workday",
+   "token": "semtech",
+   "ok": true,
+   "seen": 25,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3134,7 +3114,7 @@
    "ats": "greenhouse",
    "token": "spacex",
    "ok": true,
-   "seen": 3655,
+   "seen": 3653,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3224,7 +3204,7 @@
    "ats": "rmk",
    "token": "careers.telus.com",
    "ok": true,
-   "seen": 49,
+   "seen": 47,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3334,17 +3314,7 @@
    "ats": "rmk",
    "token": "jobs.torontohydro.com",
    "ok": true,
-   "seen": 19,
-   "kept": 0,
-   "error": "",
-   "resolved": ""
-  },
-  {
-   "company": "Trend Micro",
-   "ats": "workday",
-   "token": "trendmicro",
-   "ok": true,
-   "seen": 12,
+   "seen": 18,
    "kept": 0,
    "error": "",
    "resolved": ""
@@ -3406,6 +3376,16 @@
    "ok": true,
    "seen": 4,
    "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Unity",
+   "ats": "workday",
+   "token": "unitytech",
+   "ok": true,
+   "seen": 17,
+   "kept": 1,
    "error": "",
    "resolved": ""
   },
@@ -3584,8 +3564,28 @@
    "ats": "rmk",
    "token": "careers.wipro.com",
    "ok": true,
-   "seen": 19,
-   "kept": 5,
+   "seen": 18,
+   "kept": 4,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Workday",
+   "ats": "workday",
+   "token": "workday",
+   "ok": true,
+   "seen": 0,
+   "kept": 0,
+   "error": "",
+   "resolved": ""
+  },
+  {
+   "company": "Workday (all roles)",
+   "ats": "workday",
+   "token": "workday",
+   "ok": true,
+   "seen": 25,
+   "kept": 2,
    "error": "",
    "resolved": ""
   },
